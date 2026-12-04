@@ -36,10 +36,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 15 | Serve the page skeleton with the sidebar of sessions | Done |
 | 16 | Show a session's chat and send messages from the page | Planned, after 9 and 15 |
-| 17 | Show a session's terminal in the page | Planned, after 6, 8 and 15 |
+| 17 | Show a session's terminal in the page | In progress |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
-| 19 | Draw the settings page from the described settings | Planned, after 15 |
-| 20 | Let a plugin add a screen to the page | Planned, after 15 |
+| 19 | Draw the settings page from the described settings | In progress |
+| 20 | Let a plugin add a screen to the page | In progress |
 | 21 | Talk to a session by voice | Planned, after 16 |
 
 ## More places and harnesses
