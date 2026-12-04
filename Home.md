@@ -38,7 +38,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 16 | Show a session's chat and send messages from the page | Done |
 | 17 | Show a session's terminal in the page | In review |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
-| 19 | Draw the settings page from the described settings | In review |
+| 19 | Draw the settings page from the described settings | Done |
 | 20 | Let a plugin add a screen to the page | In review |
 | 21 | Talk to a session by voice | Planned, after 16 |
 
