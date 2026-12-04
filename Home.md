@@ -9,7 +9,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | # | Task | Status |
 |---|---|---|
 | 1 | Start the kernel from one command and answer a version request | Done |
-| 2 | Expose one versioned public API with a published schema and an event stream | In progress |
+| 2 | Expose one versioned public API with a published schema and an event stream | In review |
 | 3 | Load plugins from manifests and prove each one with shared contract tests | Planned, after 2 |
 | 4 | Keep settings in one store, readable and writable through the public API | Planned, after 2 |
 
