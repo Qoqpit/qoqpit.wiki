@@ -34,7 +34,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 15 | Serve the page skeleton with the sidebar of sessions | In review |
+| 15 | Serve the page skeleton with the sidebar of sessions | Done |
 | 16 | Show a session's chat and send messages from the page | Planned, after 9 and 15 |
 | 17 | Show a session's terminal in the page | Planned, after 6, 8 and 15 |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
