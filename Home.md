@@ -19,7 +19,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 5 | Run a terminal in a place of work, with the local computer as the first place | In progress |
+| 5 | Run a terminal in a place of work, with the local computer as the first place | In review |
 | 6 | Reach a terminal through the public API: watch it, type into it, resize it | Planned, after 5 |
 | 7 | Define the harness contract by what a harness delivers, with a fake harness | In progress |
 | 8 | Create, list, resume and end sessions that survive a kernel restart | Planned, after 5 and 7 |
