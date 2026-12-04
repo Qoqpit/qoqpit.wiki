@@ -40,7 +40,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
 | 19 | Draw the settings page from the described settings | Done |
 | 20 | Let a plugin add a screen to the page | In review |
-| 21 | Talk to a session by voice | Planned, after 16 |
+| 21 | Talk to a session by voice | In progress |
 
 ## More places and harnesses
 
