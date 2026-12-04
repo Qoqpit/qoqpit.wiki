@@ -21,7 +21,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 5 | Run a terminal in a place of work, with the local computer as the first place | Done |
 | 6 | Reach a terminal through the public API: watch it, type into it, resize it | In progress |
-| 7 | Define the harness contract by what a harness delivers, with a fake harness | In progress |
+| 7 | Define the harness contract by what a harness delivers, with a fake harness | In review |
 | 8 | Create, list, resume and end sessions that survive a kernel restart | Planned, after 5 and 7 |
 | 9 | Read a session's conversation as chat events and send it a message | Planned, after 8 |
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned, after 7 and 8 |
