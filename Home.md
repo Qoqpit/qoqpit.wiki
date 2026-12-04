@@ -26,7 +26,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 9 | Read a session's conversation as chat events and send it a message | Done |
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | In review |
 | 11 | Define a kind of agent by an instruction file and start a session in it | Done |
-| 12 | Let agents send each other durable messages | Planned, after 9 |
+| 12 | Let agents send each other durable messages | In progress |
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | In review |
 
