@@ -39,14 +39,14 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 17 | Show a session's terminal in the page | Planned, after 6, 8 and 15 |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
 | 19 | Draw the settings page from the described settings | Planned, after 15 |
-| 20 | Let a plugin add a screen to the page | Planned |
+| 20 | Let a plugin add a screen to the page | Planned, after 15 |
 | 21 | Talk to a session by voice | Planned |
 
 ## More places and harnesses
 
 | # | Task | Status |
 |---|---|---|
-| 22 | Run sessions on another computer over SSH | Planned |
+| 22 | Run sessions on another computer over SSH | Planned, after 10 |
 | 23 | Run sessions on a cloud machine | Planned |
 | 24 | Add Codex as the second harness | Planned |
 | 25 | Add Copilot as the third harness | Planned |
