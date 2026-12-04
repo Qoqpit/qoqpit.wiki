@@ -26,16 +26,16 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned, after 7 and 8 |
 | 11 | Define a kind of agent by an instruction file and start a session in it | Planned, after 8 |
 | 12 | Let agents send each other durable messages | Planned, after 9 |
-| 13 | Show each session's token use and cost | Planned |
-| 14 | Choose where a session's model comes from | Planned |
+| 13 | Show each session's token use and cost | Planned, after 7 and 8 |
+| 14 | Choose where a session's model comes from | Planned, after 7 and 8 |
 
 ## The page
 
 | # | Task | Status |
 |---|---|---|
 | 15 | Serve the page skeleton with the sidebar of sessions | Planned, after 8 |
-| 16 | Show a session's chat and send messages from the page | Planned |
-| 17 | Show a session's terminal in the page | Planned |
+| 16 | Show a session's chat and send messages from the page | Planned, after 9 and 15 |
+| 17 | Show a session's terminal in the page | Planned, after 6, 8 and 15 |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned |
 | 19 | Draw the settings page from the described settings | Planned |
 | 20 | Let a plugin add a screen to the page | Planned |
