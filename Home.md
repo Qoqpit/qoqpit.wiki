@@ -18,11 +18,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | # | Task | Status |
 |---|---|---|
 | 5 | Run a terminal in a place of work, with the local computer as the first place | Planned, after 3 |
-| 6 | Reach a terminal through the public API: watch it, type into it, resize it | Planned |
+| 6 | Reach a terminal through the public API: watch it, type into it, resize it | Planned, after 5 |
 | 7 | Define the harness contract by what a harness delivers, with a fake harness | Planned, after 3 |
-| 8 | Create, list, resume and end sessions that survive a kernel restart | Planned |
-| 9 | Read a session's conversation as chat events and send it a message | Planned |
-| 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned |
+| 8 | Create, list, resume and end sessions that survive a kernel restart | Planned, after 5 and 7 |
+| 9 | Read a session's conversation as chat events and send it a message | Planned, after 8 |
+| 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned, after 7 and 8 |
 | 11 | Define a kind of agent by an instruction file and start a session in it | Planned |
 | 12 | Let agents send each other durable messages | Planned |
 | 13 | Show each session's token use and cost | Planned |
