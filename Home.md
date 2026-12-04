@@ -13,7 +13,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 3 | Load plugins from manifests and prove each one with shared contract tests | Done |
 | 4 | Keep settings in one store, readable and writable through the public API | Done |
 | 27 | Enforce good coding practice with stricter checks that run before every push | Done |
-| 28 | Make the slow-client memory test deterministic and independent of Linux | In progress |
+| 28 | Make the slow-client memory test deterministic and independent of Linux | In review |
 
 ## Running agents
 
