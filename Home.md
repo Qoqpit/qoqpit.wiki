@@ -28,7 +28,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 11 | Define a kind of agent by an instruction file and start a session in it | Done |
 | 12 | Let agents send each other durable messages | In progress |
 | 13 | Show each session's token use and cost | Done |
-| 14 | Choose where a session's model comes from | In review |
+| 14 | Choose where a session's model comes from | Done |
 
 ## The page
 
