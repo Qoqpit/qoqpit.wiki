@@ -48,7 +48,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 22 | Run sessions on another computer over SSH | Planned, after 10 |
 | 23 | Run sessions on a cloud machine | Planned, after 22 |
-| 24 | Add Codex as the second harness | Planned, after 10 and 11 |
+| 24 | Add Codex as the second harness | In progress |
 | 25 | Add Copilot as the third harness | Planned, after 10 and 11 |
 
 ## Closing the first version
