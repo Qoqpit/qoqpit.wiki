@@ -22,9 +22,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 5 | Run a terminal in a place of work, with the local computer as the first place | Done |
 | 6 | Reach a terminal through the public API: watch it, type into it, resize it | Done |
 | 7 | Define the harness contract by what a harness delivers, with a fake harness | Done |
-| 8 | Create, list, resume and end sessions that survive a kernel restart | In review |
-| 9 | Read a session's conversation as chat events and send it a message | Planned, after 8 |
-| 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned, after 7 and 8 |
+| 8 | Create, list, resume and end sessions that survive a kernel restart | Done |
+| 9 | Read a session's conversation as chat events and send it a message | In progress |
+| 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | In progress |
 | 11 | Define a kind of agent by an instruction file and start a session in it | Planned, after 8 |
 | 12 | Let agents send each other durable messages | Planned, after 9 |
 | 13 | Show each session's token use and cost | Planned, after 7 and 8 |
