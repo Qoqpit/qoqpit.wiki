@@ -12,7 +12,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 2 | Expose one versioned public API with a published schema and an event stream | Done |
 | 3 | Load plugins from manifests and prove each one with shared contract tests | In progress |
 | 4 | Keep settings in one store, readable and writable through the public API | In progress |
-| 27 | Enforce good coding practice with stricter checks that run before every push | Selected, merged before 3 and 4 |
+| 27 | Enforce good coding practice with stricter checks that run before every push | In progress |
 
 ## Running agents
 
