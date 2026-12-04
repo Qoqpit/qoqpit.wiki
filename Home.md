@@ -27,14 +27,14 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | In progress |
 | 11 | Define a kind of agent by an instruction file and start a session in it | In review |
 | 12 | Let agents send each other durable messages | Planned, after 9 |
-| 13 | Show each session's token use and cost | In progress |
+| 13 | Show each session's token use and cost | In review |
 | 14 | Choose where a session's model comes from | In progress |
 
 ## The page
 
 | # | Task | Status |
 |---|---|---|
-| 15 | Serve the page skeleton with the sidebar of sessions | In progress |
+| 15 | Serve the page skeleton with the sidebar of sessions | In review |
 | 16 | Show a session's chat and send messages from the page | Planned, after 9 and 15 |
 | 17 | Show a session's terminal in the page | Planned, after 6, 8 and 15 |
 | 18 | Keep notes that agents write and the person reads beside the chat | Planned, after 12 and 16 |
