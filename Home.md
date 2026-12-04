@@ -10,7 +10,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 1 | Start the kernel from one command and answer a version request | Done |
 | 2 | Expose one versioned public API with a published schema and an event stream | Done |
-| 3 | Load plugins from manifests and prove each one with shared contract tests | In review |
+| 3 | Load plugins from manifests and prove each one with shared contract tests | Done |
 | 4 | Keep settings in one store, readable and writable through the public API | In review |
 | 27 | Enforce good coding practice with stricter checks that run before every push | In progress |
 
@@ -18,9 +18,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 5 | Run a terminal in a place of work, with the local computer as the first place | Planned, after 3 |
+| 5 | Run a terminal in a place of work, with the local computer as the first place | In progress |
 | 6 | Reach a terminal through the public API: watch it, type into it, resize it | Planned, after 5 |
-| 7 | Define the harness contract by what a harness delivers, with a fake harness | Planned, after 3 |
+| 7 | Define the harness contract by what a harness delivers, with a fake harness | In progress |
 | 8 | Create, list, resume and end sessions that survive a kernel restart | Planned, after 5 and 7 |
 | 9 | Read a session's conversation as chat events and send it a message | Planned, after 8 |
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Planned, after 7 and 8 |
