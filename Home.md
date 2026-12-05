@@ -14,7 +14,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 4 | Keep settings in one store, readable and writable through the public API | Done |
 | 27 | Enforce good coding practice with stricter checks that run before every push | Done |
 | 28 | Make the slow-client memory test deterministic and independent of Linux | Done |
-| 29 | Give browser tests only ports the browser accepts | Selected |
+| 29 | Give browser tests only ports the browser accepts | In progress |
 
 ## Running agents
 
@@ -38,7 +38,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 15 | Serve the page skeleton with the sidebar of sessions | Done |
 | 16 | Show a session's chat and send messages from the page | Done |
 | 17 | Show a session's terminal in the page | Done |
-| 18 | Keep notes that agents write and the person reads beside the chat | In review |
+| 18 | Keep notes that agents write and the person reads beside the chat | Done |
 | 19 | Draw the settings page from the described settings | Done |
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
