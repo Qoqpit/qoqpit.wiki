@@ -30,6 +30,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
 | 53 | Serve Qoqpit through a private cloud port | Selected |
+| 54 | Keep the person's waiting messages across a kernel restart | Selected |
 
 ## Running agents
 
