@@ -21,7 +21,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 37 | Count accepted logins, not open sockets, in the SSH test of a refused key | Done |
 | 38 | Make the full check pass every time on a healthy tree | In progress |
 | 39 | Report the error of a dropped SSH connection once, to the caller only | Done |
-| 40 | Tell every agent that it can write to other agents first | In progress |
+| 40 | Tell every agent that it can write to other agents first | In review |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
 | 42 | Deliver a message sent to a session after its SSH place reconnected | In progress |
 | 46 | Let the person remove a message that waits in a session's queue | Selected |
