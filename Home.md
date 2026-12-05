@@ -25,7 +25,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
 | 42 | Deliver a message sent to a session after its SSH place reconnected | In progress |
 | 46 | Let the person remove a message that waits in a session's queue | Selected |
-| 47 | Stop a command of the local place without waiting for its pipes forever | In progress |
+| 47 | Stop a command of the local place without waiting for its pipes forever | In review |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Selected |
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
