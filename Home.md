@@ -26,6 +26,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 42 | Deliver a message sent to a session after its SSH place reconnected | In progress |
 | 46 | Let the person remove a message that waits in a session's queue | Selected |
 | 47 | Stop a command of the local place without waiting for its pipes forever | In progress |
+| 48 | Stop a command on an SSH computer without waiting for its pipes forever | Selected |
 
 ## Running agents
 
