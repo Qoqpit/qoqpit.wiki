@@ -31,6 +31,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
 | 53 | Serve Qoqpit through a private cloud port | Selected |
 | 54 | Keep the person's waiting messages across a kernel restart | Selected |
+| 55 | Try every task's feature in a running Qoqpit before it is merged | Selected |
 
 ## Running agents
 
