@@ -34,7 +34,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 55 | Try every task's feature in a running Qoqpit before it is merged | In progress |
 | 56 | Look at how similar tools do a mechanism before building it | Done |
 | 57 | Keep records a kernel cannot read, and let newer fields pass | In progress |
-| 61 | Answer a page's requests side by side | Selected |
+| 61 | Answer a page's requests side by side | In progress |
 | 65 | Write all kept data through one small helper | Selected |
 | 68 | Make a retried send or session start safe with a key the client chooses | Planned |
 | 73 | Load a plugin folder as a Python package | Planned |
@@ -56,8 +56,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 14 | Choose where a session's model comes from | Done |
 | 31 | Tell every agent that it can keep notes for the person | Done |
 | 58 | Keep a terminal open in the page when its tmux clients are detached | In progress |
-| 59 | Show only the person's own words as theirs in a Claude Code chat | Selected |
-| 60 | Count Claude Code's subagents and one-hour cache writes in a session's cost | Selected |
+| 59 | Show only the person's own words as theirs in a Claude Code chat | In progress |
+| 60 | Count Claude Code's subagents and one-hour cache writes in a session's cost | In progress |
 | 62 | Tell remote agents the truth about replies, and let finished messages expire | Selected |
 | 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | Selected |
 | 69 | Type messages through one shared step for all three harnesses | Planned |
