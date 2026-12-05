@@ -15,7 +15,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 27 | Enforce good coding practice with stricter checks that run before every push | Done |
 | 28 | Make the slow-client memory test deterministic and independent of Linux | Done |
 | 29 | Give browser tests only ports the browser accepts | Done |
-| 32 | Stop harness tests from failing when reading the terminal takes longer than the polling interval | Selected |
+| 32 | Stop harness tests from failing when reading the terminal takes longer than the polling interval | In progress |
 
 ## Running agents
 
@@ -31,7 +31,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 12 | Let agents send each other durable messages | Done |
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | Done |
-| 31 | Tell every agent that it can keep notes for the person | In progress |
+| 31 | Tell every agent that it can keep notes for the person | In review |
 
 ## The page
 
@@ -53,7 +53,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 22 | Run sessions on another computer over SSH | Done |
 | 23 | Run sessions on a cloud machine | Planned, after 22 |
 | 24 | Add Codex as the second harness | Done |
-| 25 | Add Copilot as the third harness | In progress |
+| 25 | Add Copilot as the third harness | In review |
 
 ## Closing the first version
 
