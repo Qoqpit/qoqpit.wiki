@@ -33,6 +33,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 54 | Keep the person's waiting messages across a kernel restart | Selected |
 | 55 | Try every task's feature in a running Qoqpit before it is merged | In progress |
 | 56 | Look at how similar tools do a mechanism before building it | In progress |
+| 57 | Keep records a kernel cannot read, and let newer fields pass | Selected |
+| 61 | Answer a page's requests side by side | Selected |
+| 65 | Write all kept data through one small helper | Selected |
+| 68 | Make a retried send or session start safe with a key the client chooses | Planned |
+| 73 | Load a plugin folder as a Python package | Planned |
 
 ## Running agents
 
@@ -50,6 +55,14 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | Done |
 | 31 | Tell every agent that it can keep notes for the person | Done |
+| 58 | Keep a terminal open in the page when its tmux clients are detached | Selected |
+| 59 | Show only the person's own words as theirs in a Claude Code chat | Selected |
+| 60 | Count Claude Code's subagents and one-hour cache writes in a session's cost | Selected |
+| 62 | Tell remote agents the truth about replies, and let finished messages expire | Selected |
+| 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | Selected |
+| 69 | Type messages through one shared step for all three harnesses | Planned |
+| 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Planned |
+| 72 | Share one tmux client per terminal and publish size changes | Planned |
 
 ## The page
 
@@ -63,6 +76,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
+| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Planned |
 
 ## More places and harnesses
 
@@ -78,6 +92,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 43 | Install Python and tmux on a new cloud machine that lacks them | Selected |
 | 44 | Give a session its own git worktree | Selected |
 | 45 | Run a session in a Podman container on this computer | Selected |
+| 63 | Connect to remote places only when needed, and notice a stalled connection | Selected |
+| 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Selected |
+| 66 | Run the same worker for the local place as for SSH and the cloud | Selected |
 
 ## Closing the first version
 
