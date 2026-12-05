@@ -50,7 +50,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 22 | Run sessions on another computer over SSH | In review |
+| 22 | Run sessions on another computer over SSH | Done |
 | 23 | Run sessions on a cloud machine | Planned, after 22 |
 | 24 | Add Codex as the second harness | Done |
 | 25 | Add Copilot as the third harness | In progress |
