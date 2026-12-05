@@ -20,6 +20,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 36 | Make the terminal page test wait for the second terminal's first size | Done |
 | 37 | Count accepted logins, not open sockets, in the SSH test of a refused key | Done |
 | 38 | Make the full check pass every time on a healthy tree | In progress |
+| 39 | Report the error of a dropped SSH connection once, to the caller only | Selected |
 
 ## Running agents
 
