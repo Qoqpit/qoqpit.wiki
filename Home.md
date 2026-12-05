@@ -19,6 +19,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 33 | Count the built-in plugins' code in the coverage floor | In progress |
 | 36 | Make the terminal page test wait for the second terminal's first size | Selected |
 | 37 | Count accepted logins, not open sockets, in the SSH test of a refused key | In progress |
+| 38 | Make the full check pass every time on a healthy tree | Selected |
 
 ## Running agents
 
