@@ -60,7 +60,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 23 | Run sessions on a cloud machine | In progress |
 | 24 | Add Codex as the second harness | Done |
 | 25 | Add Copilot as the third harness | Done |
-| 34 | Carry a harness's login to the place where a session starts | In progress |
+| 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
 
 ## Closing the first version
