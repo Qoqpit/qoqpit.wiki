@@ -17,6 +17,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 29 | Give browser tests only ports the browser accepts | Done |
 | 32 | Stop harness tests from failing when reading the terminal takes longer than the polling interval | In progress |
 | 33 | Count the built-in plugins' code in the coverage floor | In progress |
+| 36 | Make the terminal page test wait for the second terminal's first size | Selected |
 
 ## Running agents
 
@@ -52,9 +53,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | # | Task | Status |
 |---|---|---|
 | 22 | Run sessions on another computer over SSH | Done |
-| 23 | Run sessions on a cloud machine | Planned |
+| 23 | Run sessions on a cloud machine | Selected |
 | 24 | Add Codex as the second harness | Done |
 | 25 | Add Copilot as the third harness | Done |
+| 34 | Carry a harness's login to the place where a session starts | Selected |
+| 35 | Let a session with a model source run on another computer | Selected |
 
 ## Closing the first version
 
