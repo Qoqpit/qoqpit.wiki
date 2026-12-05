@@ -24,7 +24,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 40 | Tell every agent that it can write to other agents first | Done |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
 | 42 | Deliver a message sent to a session after its SSH place reconnected | Done |
-| 46 | Let the person remove a message that waits in a session's queue | Selected |
+| 46 | Let the person remove a message that waits in a session's queue | In progress |
 | 47 | Stop a command of the local place without waiting for its pipes forever | Done |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | In progress |
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
@@ -40,7 +40,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 7 | Define the harness contract by what a harness delivers, with a fake harness | Done |
 | 8 | Create, list, resume and end sessions that survive a kernel restart | Done |
 | 9 | Read a session's conversation as chat events and send it a message | Done |
-| 52 | Clear the waiting indicator when Codex receives a message with CRLF line endings | In review |
+| 52 | Clear the waiting indicator when Codex receives a message with CRLF line endings | Done |
 | 10 | Add Claude Code as the first harness: a terminal, its hooks for state, its transcript for the conversation | Done |
 | 11 | Define a kind of agent by an instruction file and start a session in it | Done |
 | 12 | Let agents send each other durable messages | Done |
