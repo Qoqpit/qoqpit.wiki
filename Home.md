@@ -65,6 +65,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
 | 43 | Install Python and tmux on a new cloud machine that lacks them | Selected |
+| 44 | Give a session its own git worktree | Selected |
+| 45 | Run a session in a Podman container on this computer | Selected |
 
 ## Closing the first version
 
