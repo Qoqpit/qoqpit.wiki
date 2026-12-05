@@ -32,6 +32,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 53 | Serve Qoqpit through a private cloud port | Selected |
 | 54 | Keep the person's waiting messages across a kernel restart | Selected |
 | 55 | Try every task's feature in a running Qoqpit before it is merged | Selected |
+| 56 | Look at how similar tools do a mechanism before building it | Selected |
 
 ## Running agents
 
