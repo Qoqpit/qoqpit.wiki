@@ -30,7 +30,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 12 | Let agents send each other durable messages | Done |
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | Done |
-| 31 | Tell every agent that it can keep notes for the person | Selected |
+| 31 | Tell every agent that it can keep notes for the person | In progress |
 
 ## The page
 
