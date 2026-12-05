@@ -16,10 +16,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 28 | Make the slow-client memory test deterministic and independent of Linux | Done |
 | 29 | Give browser tests only ports the browser accepts | Done |
 | 32 | Stop harness tests from failing when reading the terminal takes longer than the polling interval | In progress |
-| 33 | Count the built-in plugins' code in the coverage floor | In review |
+| 33 | Count the built-in plugins' code in the coverage floor | Done |
 | 36 | Make the terminal page test wait for the second terminal's first size | In review |
 | 37 | Count accepted logins, not open sockets, in the SSH test of a refused key | In progress |
-| 38 | Make the full check pass every time on a healthy tree | Selected |
+| 38 | Make the full check pass every time on a healthy tree | In progress |
 
 ## Running agents
 
