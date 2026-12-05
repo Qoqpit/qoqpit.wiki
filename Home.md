@@ -30,6 +30,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 12 | Let agents send each other durable messages | Done |
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | Done |
+| 31 | Tell every agent that it can keep notes for the person | Selected |
 
 ## The page
 
@@ -42,6 +43,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 19 | Draw the settings page from the described settings | Done |
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
+| 30 | Let the person rename, attach, detach and delete notes on the page | Selected |
 
 ## More places and harnesses
 
