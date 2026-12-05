@@ -23,6 +23,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 39 | Report the error of a dropped SSH connection once, to the caller only | Done |
 | 40 | Tell every agent that it can write to other agents first | Selected |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
+| 42 | Deliver a message sent to a session after its SSH place reconnected | Selected |
 
 ## Running agents
 
