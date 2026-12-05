@@ -16,7 +16,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 28 | Make the slow-client memory test deterministic and independent of Linux | Done |
 | 29 | Give browser tests only ports the browser accepts | Done |
 | 32 | Stop harness tests from failing when reading the terminal takes longer than the polling interval | In progress |
-| 33 | Count the built-in plugins' code in the coverage floor | Selected |
+| 33 | Count the built-in plugins' code in the coverage floor | In progress |
 
 ## Running agents
 
@@ -52,7 +52,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | # | Task | Status |
 |---|---|---|
 | 22 | Run sessions on another computer over SSH | Done |
-| 23 | Run sessions on a cloud machine | Planned, after 22 |
+| 23 | Run sessions on a cloud machine | Planned |
 | 24 | Add Codex as the second harness | Done |
 | 25 | Add Copilot as the third harness | Done |
 
