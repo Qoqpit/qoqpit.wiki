@@ -22,7 +22,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 38 | Make the full check pass every time on a healthy tree | In progress |
 | 39 | Report the error of a dropped SSH connection once, to the caller only | Done |
 | 40 | Tell every agent that it can write to other agents first | Selected |
-| 41 | Leave no tmux process behind when a caller of the local place is cancelled | Selected |
+| 41 | Leave no tmux process behind when a caller of the local place is cancelled | In progress |
 
 ## Running agents
 
@@ -58,7 +58,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | # | Task | Status |
 |---|---|---|
 | 22 | Run sessions on another computer over SSH | Done |
-| 23 | Run sessions on a cloud machine | In progress |
+| 23 | Run sessions on a cloud machine | In review |
 | 24 | Add Codex as the second harness | Done |
 | 25 | Add Copilot as the third harness | Done |
 | 34 | Carry a harness's login to the place where a session starts | Done |
