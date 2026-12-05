@@ -66,6 +66,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 22 | Run sessions on another computer over SSH | Done |
 | 23 | Run sessions on a cloud machine | Done |
 | 24 | Add Codex as the second harness | Done |
+| 51 | Deliver chat messages to Codex when its prompt has no border | Selected |
 | 25 | Add Copilot as the third harness | Done |
 | 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
