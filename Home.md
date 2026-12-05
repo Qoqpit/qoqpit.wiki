@@ -64,6 +64,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 25 | Add Copilot as the third harness | Done |
 | 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
+| 43 | Install Python and tmux on a new cloud machine that lacks them | Selected |
 
 ## Closing the first version
 
