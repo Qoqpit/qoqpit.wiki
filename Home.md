@@ -24,6 +24,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 40 | Tell every agent that it can write to other agents first | In progress |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
 | 42 | Deliver a message sent to a session after its SSH place reconnected | In progress |
+| 46 | Let the person remove a message that waits in a session's queue | Selected |
 
 ## Running agents
 
