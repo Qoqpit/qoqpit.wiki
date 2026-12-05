@@ -55,7 +55,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 13 | Show each session's token use and cost | Done |
 | 14 | Choose where a session's model comes from | Done |
 | 31 | Tell every agent that it can keep notes for the person | Done |
-| 58 | Keep a terminal open in the page when its tmux clients are detached | Selected |
+| 58 | Keep a terminal open in the page when its tmux clients are detached | In progress |
 | 59 | Show only the person's own words as theirs in a Claude Code chat | Selected |
 | 60 | Count Claude Code's subagents and one-hour cache writes in a session's cost | Selected |
 | 62 | Tell remote agents the truth about replies, and let finished messages expire | Selected |
