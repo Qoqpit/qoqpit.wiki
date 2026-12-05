@@ -31,9 +31,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
 | 53 | Serve Qoqpit through a private cloud port | Selected |
 | 54 | Keep the person's waiting messages across a kernel restart | Selected |
-| 55 | Try every task's feature in a running Qoqpit before it is merged | In progress |
+| 55 | Try every task's feature in a running Qoqpit before it is merged | Done |
 | 56 | Look at how similar tools do a mechanism before building it | Done |
-| 57 | Keep records a kernel cannot read, and let newer fields pass | In progress |
+| 57 | Keep records a kernel cannot read, and let newer fields pass | Done |
 | 61 | Answer a page's requests side by side | In progress |
 | 65 | Write all kept data through one small helper | Selected |
 | 68 | Make a retried send or session start safe with a key the client chooses | Planned |
