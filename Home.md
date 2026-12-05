@@ -24,7 +24,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 40 | Tell every agent that it can write to other agents first | Done |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
 | 42 | Deliver a message sent to a session after its SSH place reconnected | Done |
-| 46 | Let the person remove a message that waits in a session's queue | In progress |
+| 46 | Let the person remove a message that waits in a session's queue | Done |
 | 47 | Stop a command of the local place without waiting for its pipes forever | Done |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Done |
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
