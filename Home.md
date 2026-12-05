@@ -29,6 +29,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Selected |
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
+| 53 | Serve Qoqpit through a private cloud port | Selected |
 
 ## Running agents
 
