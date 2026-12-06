@@ -72,6 +72,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 80 | Diagnose why the first chat message can stay queued in an idle Codex session | Done |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Done |
 | 72 | Share one tmux client per terminal and publish size changes | Done |
+| 87 | Include replies with dated and versioned model identifiers in the session cost estimate | Selected |
 
 ## The page
 
