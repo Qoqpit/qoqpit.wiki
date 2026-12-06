@@ -89,6 +89,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Done |
 | 85 | Show when the current note version was written after a rename or holder change | In progress |
 | 86 | Diagnose blank content when reopening a saved note | Done |
+| 88 | Choose the reading voice from the answer the person hears | Selected |
 
 ## More places and harnesses
 
