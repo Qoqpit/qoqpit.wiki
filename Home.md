@@ -38,7 +38,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 65 | Write all kept data through one small helper | In progress |
 | 77 | Make the SSH model-key test pass everywhere | Done |
 | 68 | Make a retried send or session start safe with a key the client chooses | Selected |
-| 73 | Load a plugin folder as a Python package | Selected |
+| 73 | Load a plugin folder as a Python package | In progress |
 
 ## Running agents
 
@@ -81,7 +81,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
-| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Selected |
+| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | In progress |
 
 ## More places and harnesses
 
