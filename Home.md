@@ -65,7 +65,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 75 | Offer an agent's message again when its recipient is resumed | Done |
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
 | 78 | Show a Codex session as idle after the person stops its turn | Paused |
-| 69 | Type messages through one shared step for all three harnesses | Selected |
+| 69 | Type messages through one shared step for all three harnesses | In progress |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Planned |
 | 72 | Share one tmux client per terminal and publish size changes | Planned |
 
