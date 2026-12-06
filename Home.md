@@ -74,7 +74,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 72 | Share one tmux client per terminal and publish size changes | Done |
 | 87 | Include replies with dated and versioned model identifiers in the session cost estimate | Done |
 | 90 | Start an agent with isolated settings in PRoot | In progress |
-| 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Selected |
+| 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | In progress |
 
 ## The page
 
