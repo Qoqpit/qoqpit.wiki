@@ -86,6 +86,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
 | 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Done |
+| 85 | Show when the current note version was written after a rename or holder change | Selected |
 
 ## More places and harnesses
 
