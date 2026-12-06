@@ -90,7 +90,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 85 | Show when the current note version was written after a rename or holder change | In progress |
 | 86 | Diagnose blank content when reopening a saved note | Done |
 | 88 | Choose the reading voice from the answer the person hears | In progress |
-| 89 | Mark changed values in adjacent note table cells | Selected |
+| 89 | Mark changed values in adjacent note table cells | In progress |
 
 ## More places and harnesses
 
