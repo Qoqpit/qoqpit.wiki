@@ -34,7 +34,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 55 | Try every task's feature in a running Qoqpit before it is merged | Done |
 | 56 | Look at how similar tools do a mechanism before building it | Done |
 | 57 | Keep records a kernel cannot read, and let newer fields pass | Done |
-| 61 | Answer a page's requests side by side | In progress |
+| 61 | Answer a page's requests side by side | Done |
 | 65 | Write all kept data through one small helper | Selected |
 | 68 | Make a retried send or session start safe with a key the client chooses | Planned |
 | 73 | Load a plugin folder as a Python package | Planned |
