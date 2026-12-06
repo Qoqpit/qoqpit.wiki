@@ -72,7 +72,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 80 | Diagnose why the first chat message can stay queued in an idle Codex session | Done |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Done |
 | 72 | Share one tmux client per terminal and publish size changes | Done |
-| 87 | Include replies with dated and versioned model identifiers in the session cost estimate | In progress |
+| 87 | Include replies with dated and versioned model identifiers in the session cost estimate | Done |
 | 90 | Start an agent with isolated settings in PRoot | In progress |
 
 ## The page
@@ -90,7 +90,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Done |
 | 85 | Show when the current note version was written after a rename or holder change | Done |
 | 86 | Diagnose blank content when reopening a saved note | Done |
-| 88 | Choose the reading voice from the answer the person hears | In progress |
+| 88 | Choose the reading voice from the answer the person hears | Done |
 | 89 | Mark changed values in adjacent note table cells | In progress |
 | 91 | Show the correct talk button state after a hands-free conversation stops | In progress |
 
