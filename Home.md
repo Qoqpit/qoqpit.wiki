@@ -107,4 +107,4 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 26 | Build tasks and their queue as the first whole-feature plugin | In progress |
+| 26 | Build tasks and their queue as the first whole-feature plugin | Done |
