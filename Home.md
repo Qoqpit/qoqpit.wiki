@@ -88,7 +88,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
 | 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Done |
-| 85 | Show when the current note version was written after a rename or holder change | In progress |
+| 85 | Show when the current note version was written after a rename or holder change | Done |
 | 86 | Diagnose blank content when reopening a saved note | Done |
 | 88 | Choose the reading voice from the answer the person hears | In progress |
 | 89 | Mark changed values in adjacent note table cells | In progress |
@@ -104,7 +104,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 25 | Add Copilot as the third harness | Done |
 | 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
-| 43 | Install Python and tmux on a new cloud machine that lacks them | In progress |
+| 43 | Install Python and tmux on a new cloud machine that lacks them | Done |
 | 44 | Give a session its own git worktree | Done |
 | 45 | Run a session in a Podman container on this computer | In progress |
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
@@ -117,4 +117,4 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 26 | Build tasks and their queue as the first whole-feature plugin | Done |
 | 82 | Show how to start and queue assigned issues from a fresh checkout | Done |
-| 84 | Read assigned issues for GitHub accounts with an underscore | In progress |
+| 84 | Read assigned issues for GitHub accounts with an underscore | Done |
