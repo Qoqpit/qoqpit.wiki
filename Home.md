@@ -111,4 +111,4 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 26 | Build tasks and their queue as the first whole-feature plugin | Done |
 | 82 | Show how to start and queue assigned issues from a fresh checkout | Done |
-| 84 | Read assigned issues for GitHub accounts with an underscore | Selected |
+| 84 | Read assigned issues for GitHub accounts with an underscore | In progress |
