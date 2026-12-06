@@ -59,7 +59,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 59 | Show only the person's own words as theirs in a Claude Code chat | Done |
 | 60 | Count Claude Code's subagents and one-hour cache writes in a session's cost | Done |
 | 62 | Tell remote agents the truth about replies, and let finished messages expire | In progress |
-| 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | In progress |
+| 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | Done |
 | 74 | Keep an open terminal view working when its session is resumed | In progress |
 | 69 | Type messages through one shared step for all three harnesses | Planned |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Planned |
