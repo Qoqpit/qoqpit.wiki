@@ -27,7 +27,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 46 | Let the person remove a message that waits in a session's queue | Done |
 | 47 | Stop a command of the local place without waiting for its pipes forever | Done |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Done |
-| 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
+| 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | In progress |
 | 50 | Give the data folder a format version and one kernel at a time | In progress |
 | 53 | Serve Qoqpit through a private cloud port | In progress |
 | 54 | Keep the person's waiting messages across a kernel restart | Done |
@@ -35,7 +35,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 56 | Look at how similar tools do a mechanism before building it | Done |
 | 57 | Keep records a kernel cannot read, and let newer fields pass | Done |
 | 61 | Answer a page's requests side by side | Done |
-| 65 | Write all kept data through one small helper | In progress |
+| 65 | Write all kept data through one small helper | Done |
 | 77 | Make the SSH model-key test pass everywhere | Done |
 | 68 | Make a retried send or session start safe with a key the client chooses | In progress |
 | 73 | Load a plugin folder as a Python package | In progress |
