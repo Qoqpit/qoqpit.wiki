@@ -62,7 +62,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | Done |
 | 74 | Keep an open terminal view working when its session is resumed | Done |
 | 75 | Offer an agent's message again when its recipient is resumed | Selected |
-| 76 | Send a long message to Copilot in a narrow terminal | Selected |
+| 76 | Send a long message to Copilot in a narrow terminal | In progress |
 | 69 | Type messages through one shared step for all three harnesses | Planned |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Planned |
 | 72 | Share one tmux client per terminal and publish size changes | Planned |
