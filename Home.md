@@ -40,7 +40,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 68 | Make a retried send or session start safe with a key the client chooses | Done |
 | 73 | Load a plugin folder as a Python package | Done |
 | 81 | Account for unreadable subprocess coverage in the full check | Done |
-| 83 | Enforce the existing coverage floor before rounding | In progress |
+| 83 | Enforce the existing coverage floor before rounding | Done |
 
 ## Running agents
 
