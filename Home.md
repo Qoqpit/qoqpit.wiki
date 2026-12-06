@@ -37,7 +37,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 61 | Answer a page's requests side by side | Done |
 | 65 | Write all kept data through one small helper | In progress |
 | 77 | Make the SSH model-key test pass everywhere | Done |
-| 68 | Make a retried send or session start safe with a key the client chooses | Selected |
+| 68 | Make a retried send or session start safe with a key the client chooses | In progress |
 | 73 | Load a plugin folder as a Python package | In progress |
 
 ## Running agents
@@ -66,7 +66,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
 | 78 | Show a Codex session as idle after the person stops its turn | Paused |
 | 69 | Type messages through one shared step for all three harnesses | In progress |
-| 79 | Leave a Codex draft for manual submission when another terminal input edits it | Selected |
+| 79 | Leave a Codex draft for manual submission when another terminal input edits it | In progress |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Selected |
 | 72 | Share one tmux client per terminal and publish size changes | In progress |
 
