@@ -30,13 +30,13 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
 | 50 | Give the data folder a format version and one kernel at a time | Selected |
 | 53 | Serve Qoqpit through a private cloud port | Selected |
-| 54 | Keep the person's waiting messages across a kernel restart | Code review |
+| 54 | Keep the person's waiting messages across a kernel restart | Done |
 | 55 | Try every task's feature in a running Qoqpit before it is merged | Done |
 | 56 | Look at how similar tools do a mechanism before building it | Done |
 | 57 | Keep records a kernel cannot read, and let newer fields pass | Done |
 | 61 | Answer a page's requests side by side | Done |
 | 65 | Write all kept data through one small helper | Selected |
-| 77 | Make the SSH model-key test pass everywhere | Code review |
+| 77 | Make the SSH model-key test pass everywhere | Done |
 | 68 | Make a retried send or session start safe with a key the client chooses | Planned |
 | 73 | Load a plugin folder as a Python package | Planned |
 
@@ -62,7 +62,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 62 | Tell remote agents the truth about replies, and let finished messages expire | Done |
 | 67 | Keep the agent's state right after a crash, with a Copilot subagent, and for questions in quotes | Done |
 | 74 | Keep an open terminal view working when its session is resumed | Done |
-| 75 | Offer an agent's message again when its recipient is resumed | Selected |
+| 75 | Offer an agent's message again when its recipient is resumed | In progress |
 | 76 | Send a long message to Copilot in a narrow terminal | In progress |
 | 78 | Show a Codex session as idle after the person stops its turn | In progress |
 | 69 | Type messages through one shared step for all three harnesses | Planned |
