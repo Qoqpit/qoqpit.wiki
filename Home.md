@@ -37,8 +37,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 61 | Answer a page's requests side by side | Done |
 | 65 | Write all kept data through one small helper | In progress |
 | 77 | Make the SSH model-key test pass everywhere | Done |
-| 68 | Make a retried send or session start safe with a key the client chooses | Planned |
-| 73 | Load a plugin folder as a Python package | Planned |
+| 68 | Make a retried send or session start safe with a key the client chooses | Selected |
+| 73 | Load a plugin folder as a Python package | Selected |
 
 ## Running agents
 
@@ -66,8 +66,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
 | 78 | Show a Codex session as idle after the person stops its turn | Paused |
 | 69 | Type messages through one shared step for all three harnesses | In progress |
-| 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Planned |
-| 72 | Share one tmux client per terminal and publish size changes | Planned |
+| 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Selected |
+| 72 | Share one tmux client per terminal and publish size changes | Selected |
 
 ## The page
 
@@ -81,7 +81,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
-| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Planned |
+| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Selected |
 
 ## More places and harnesses
 
