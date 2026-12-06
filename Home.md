@@ -66,7 +66,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
 | 78 | Show a Codex session as idle after the person stops its turn | Paused |
 | 69 | Type messages through one shared step for all three harnesses | Done |
-| 79 | Leave a Codex draft for manual submission when another terminal input edits it | In progress |
+| 79 | Leave a Codex draft for manual submission when another terminal input edits it | Done |
 | 80 | Diagnose why the first chat message can stay queued in an idle Codex session | Done |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | In progress |
 | 72 | Share one tmux client per terminal and publish size changes | In progress |
