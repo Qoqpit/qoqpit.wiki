@@ -92,6 +92,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 86 | Diagnose blank content when reopening a saved note | Done |
 | 88 | Choose the reading voice from the answer the person hears | In progress |
 | 89 | Mark changed values in adjacent note table cells | In progress |
+| 91 | Show the correct talk button state after a hands-free conversation stops | Selected |
 
 ## More places and harnesses
 
