@@ -28,8 +28,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 47 | Stop a command of the local place without waiting for its pipes forever | Done |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Done |
 | 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Selected |
-| 50 | Give the data folder a format version and one kernel at a time | Selected |
-| 53 | Serve Qoqpit through a private cloud port | Selected |
+| 50 | Give the data folder a format version and one kernel at a time | In progress |
+| 53 | Serve Qoqpit through a private cloud port | In progress |
 | 54 | Keep the person's waiting messages across a kernel restart | Done |
 | 55 | Try every task's feature in a running Qoqpit before it is merged | Done |
 | 56 | Look at how similar tools do a mechanism before building it | Done |
@@ -94,8 +94,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 25 | Add Copilot as the third harness | Done |
 | 34 | Carry a harness's login to the place where a session starts | Done |
 | 35 | Let a session with a model source run on another computer | Done |
-| 43 | Install Python and tmux on a new cloud machine that lacks them | Selected |
-| 44 | Give a session its own git worktree | Selected |
+| 43 | Install Python and tmux on a new cloud machine that lacks them | In progress |
+| 44 | Give a session its own git worktree | In progress |
 | 45 | Run a session in a Podman container on this computer | Selected |
 | 63 | Connect to remote places only when needed, and notice a stalled connection | In progress |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Selected |
