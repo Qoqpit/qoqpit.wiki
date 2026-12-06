@@ -38,7 +38,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 65 | Write all kept data through one small helper | Done |
 | 77 | Make the SSH model-key test pass everywhere | Done |
 | 68 | Make a retried send or session start safe with a key the client chooses | In progress |
-| 73 | Load a plugin folder as a Python package | In review |
+| 73 | Load a plugin folder as a Python package | Done |
 
 ## Running agents
 
