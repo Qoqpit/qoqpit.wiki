@@ -67,7 +67,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 78 | Show a Codex session as idle after the person stops its turn | Paused |
 | 69 | Type messages through one shared step for all three harnesses | In progress |
 | 70 | Share the harness plugins' log plumbing, and read Copilot's screen only when needed | Selected |
-| 72 | Share one tmux client per terminal and publish size changes | Selected |
+| 72 | Share one tmux client per terminal and publish size changes | In progress |
 
 ## The page
 
