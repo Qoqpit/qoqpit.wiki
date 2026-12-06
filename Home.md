@@ -39,6 +39,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 77 | Make the SSH model-key test pass everywhere | Done |
 | 68 | Make a retried send or session start safe with a key the client chooses | Done |
 | 73 | Load a plugin folder as a Python package | Done |
+| 81 | Account for unreadable subprocess coverage in the full check | Selected |
 
 ## Running agents
 
