@@ -19,7 +19,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 33 | Count the built-in plugins' code in the coverage floor | Done |
 | 36 | Make the terminal page test wait for the second terminal's first size | Done |
 | 37 | Count accepted logins, not open sockets, in the SSH test of a refused key | Done |
-| 38 | Make the full check pass every time on a healthy tree | In progress |
+| 38 | Make the full check pass every time on a healthy tree | Done |
 | 39 | Report the error of a dropped SSH connection once, to the caller only | Done |
 | 40 | Tell every agent that it can write to other agents first | Done |
 | 41 | Leave no tmux process behind when a caller of the local place is cancelled | Done |
