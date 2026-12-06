@@ -27,7 +27,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 46 | Let the person remove a message that waits in a session's queue | Done |
 | 47 | Stop a command of the local place without waiting for its pipes forever | Done |
 | 48 | Stop a command on an SSH computer without waiting for its pipes forever | Done |
-| 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | In progress |
+| 49 | Keep a copy of Qoqpit's data outside the computer, first in a git repository | Done |
 | 50 | Give the data folder a format version and one kernel at a time | Done |
 | 53 | Serve Qoqpit through a private cloud port | In progress |
 | 54 | Keep the person's waiting messages across a kernel restart | Done |
