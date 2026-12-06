@@ -83,7 +83,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 20 | Let a plugin add a screen to the page | Done |
 | 21 | Talk to a session by voice | Done |
 | 30 | Let the person rename, attach, detach and delete notes on the page | Done |
-| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | In progress |
+| 71 | Start the terminal view with the program's modes and scrollback, and answer terminal queries once | Done |
 
 ## More places and harnesses
 
