@@ -86,6 +86,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 103 | Track the Codex model picker from chat through selection or cancellation | Done |
 | 105 | Wait for a slow agent to show the pasted message before calling it uncertain | Done |
 | 106 | Start Codex ready for the first message in the chosen folder | Done |
+| 107 | Approve Codex's hooks review on Start | In progress |
 
 ## The page
 
