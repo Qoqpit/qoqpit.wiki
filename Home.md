@@ -82,7 +82,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 99 | Create a missing session folder when Start is pressed | Done |
 | 101 | Start Claude Code ready for the first message in the chosen folder | In progress |
 | 102 | Show a rejected Claude Code slash command in chat and release the queue | In progress |
-| 103 | Track the Codex model picker from chat through selection or cancellation | Selected |
+| 103 | Track the Codex model picker from chat through selection or cancellation | In progress |
 
 ## The page
 
