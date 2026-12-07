@@ -121,10 +121,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 95 | Populate Harness when its first response arrives in an open New session form | Done |
 | 97 | Choose a session folder by browsing the selected computer | Done |
 | 109 | Show a session's model and effort in its header | Done |
-| 110 | Change the model, effort and auto-compact of a running session | Selected |
+| 110 | Change the model, effort and auto-compact of a running session | In progress |
 | 111 | Show how full a session's context is and compact it from the page | Selected |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
-| 115 | Answer the agent's questions and permission requests from the chat | Selected |
+| 115 | Answer the agent's questions and permission requests from the chat | In progress |
 | 116 | Show images in the chat | Selected |
 | 117 | Show how long the agent has been working and what it is doing now | Selected |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
@@ -132,8 +132,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 120 | Attach files and images to a message and to the terminal | Selected |
 | 121 | Choose the answer length for typed messages | Selected |
 | 122 | Recall earlier messages with the arrow keys | Selected |
-| 123 | Rename a session in the page and name it from its conversation | Selected |
-| 124 | Resume an interrupted session from the page | Selected |
+| 123 | Rename a session in the page and name it from its conversation | In progress |
+| 124 | Resume an interrupted session from the page | In progress |
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
 | 126 | Group and order sessions in the list, with a menu on each row | Selected |
 | 128 | Mark the kind of agent and the harness in a session's row | Selected |
