@@ -93,6 +93,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 127 | Put a session to sleep and wake it | Selected |
 | 135 | Open a side chat beside a session | Selected |
 | 136 | Continue a copy of a conversation in a new session | Selected |
+| 146 | Tell the other sessions when a note they hold changes | Selected |
+| 147 | Let agents in remote places send and answer messages | Selected |
+| 148 | Let a session wake itself at set minutes of the hour | Selected |
+| 149 | Let an agent drive the page of its session | Selected |
 
 ## The page
 
@@ -139,6 +143,17 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 133 | Browse and read a session's files in a panel | Selected |
 | 134 | Make the terminal usable on a touch screen | Selected |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Selected |
+| 138 | Voice conversation: speak progress while the agent works | Selected |
+| 139 | Voices and speech recognition from cloud services, as plugins | Selected |
+| 140 | A figure for the voice conversation, and reading a note aloud | Selected |
+| 141 | List all notes, with search and groups | Selected |
+| 142 | Let the person edit and create notes | Selected |
+| 143 | Show a note's earlier versions and restore one | Selected |
+| 144 | Let an agent show a note and point at a part of it | Selected |
+| 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
+| 153 | Keyboard shortcuts for the page | Selected |
+| 154 | A set-up checklist in Settings | Selected |
+| 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 
 ## More places and harnesses
 
@@ -157,6 +172,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Done |
 | 66 | Run the same worker for the local place as for SSH and the cloud | Done |
+| 150 | List the places and manage them from the page | Selected |
+| 151 | Show a place's disk and memory, as a plugin | Selected |
+| 152 | Keep a cloud machine awake while it is used | Selected |
 
 ## Closing the first version
 
