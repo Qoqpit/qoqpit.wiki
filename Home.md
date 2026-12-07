@@ -80,8 +80,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 96 | Confirm the agent has stopped when ending a session after a lost launch reply | Done |
 | 98 | Explain a Stop pressed before Copilot displays its permission prompt | Done |
 | 99 | Create a missing session folder when Start is pressed | Done |
-| 101 | Start Claude Code ready for the first message in the chosen folder | Selected |
-| 102 | Show a rejected Claude Code slash command in chat and release the queue | Selected |
+| 101 | Start Claude Code ready for the first message in the chosen folder | In progress |
+| 102 | Show a rejected Claude Code slash command in chat and release the queue | In progress |
 
 ## The page
 
