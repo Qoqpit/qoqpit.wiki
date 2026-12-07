@@ -97,7 +97,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 147 | Let agents in remote places send and answer messages | Selected |
 | 148 | Let a session wake itself at set minutes of the hour | Selected |
 | 149 | Let an agent drive the page of its session | Selected |
-| 162 | A Helpful assistant kind of agent as the worked example | Selected |
+| 162 | A Helpful assistant kind of agent as the worked example | In progress |
 
 ## The page
 
@@ -120,7 +120,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
 | 95 | Populate Harness when its first response arrives in an open New session form | Done |
 | 97 | Choose a session folder by browsing the selected computer | Done |
-| 109 | Show a session's model and effort in its header | In progress |
+| 109 | Show a session's model and effort in its header | Done |
 | 110 | Change the model, effort and auto-compact of a running session | Selected |
 | 111 | Show how full a session's context is and compact it from the page | Selected |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
