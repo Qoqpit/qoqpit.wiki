@@ -88,6 +88,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 106 | Start Codex ready for the first message in the chosen folder | Done |
 | 107 | Approve Codex's hooks review on Start | In progress |
 | 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | In progress |
+| 113 | Offer Claude Code's own models under its own login | In progress |
+| 114 | Switch a session's agent during a conversation | Selected |
 
 ## The page
 
@@ -112,6 +114,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 97 | Choose a session folder by browsing the selected computer | Done |
 | 109 | Show a session's model and effort in its header | In progress |
 | 110 | Change the model, effort and auto-compact of a running session | Selected |
+| 111 | Show how full a session's context is and compact it from the page | Selected |
+| 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
 
 ## More places and harnesses
 
