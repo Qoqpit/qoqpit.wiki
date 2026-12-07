@@ -76,9 +76,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 90 | Start an agent with isolated settings in PRoot | Done |
 | 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Done |
 | 94 | Explain a missing folder on the selected computer before starting a session | Done |
-| 96 | Confirm the agent has stopped when ending a session after a lost launch reply | In review |
+| 96 | Confirm the agent has stopped when ending a session after a lost launch reply | Done |
 | 98 | Explain a Stop pressed before Copilot displays its permission prompt | Done |
-| 99 | Create a missing session folder when Start is pressed | In progress |
+| 99 | Create a missing session folder when Start is pressed | In review |
 
 ## The page
 
@@ -100,7 +100,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 91 | Show the correct talk button state after a hands-free conversation stops | Done |
 | 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
 | 95 | Populate Harness when its first response arrives in an open New session form | Done |
-| 97 | Choose a session folder by browsing the selected computer | In review |
+| 97 | Choose a session folder by browsing the selected computer | Done |
 
 ## More places and harnesses
 
