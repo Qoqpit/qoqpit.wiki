@@ -90,6 +90,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | In progress |
 | 113 | Offer Claude Code's own models under its own login | In progress |
 | 114 | Switch a session's agent during a conversation | Selected |
+| 127 | Put a session to sleep and wake it | Selected |
 
 ## The page
 
@@ -123,6 +124,14 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 119 | Complete commands and mention sessions in the message field | Selected |
 | 120 | Attach files and images to a message and to the terminal | Selected |
 | 121 | Choose the answer length for typed messages | Selected |
+| 122 | Recall earlier messages with the arrow keys | Selected |
+| 123 | Rename a session in the page and name it from its conversation | Selected |
+| 124 | Resume an interrupted session from the page | Selected |
+| 125 | Choose the kind of agent and a first message in the New session form | Selected |
+| 126 | Group and order sessions in the list, with a menu on each row | Selected |
+| 128 | Mark the kind of agent and the harness in a session's row | Selected |
+| 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
+| 130 | Open a plain terminal without an agent | Selected |
 
 ## More places and harnesses
 
