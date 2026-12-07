@@ -96,6 +96,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 89 | Mark changed values in adjacent note table cells | Done |
 | 91 | Show the correct talk button state after a hands-free conversation stops | Done |
 | 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
+| 95 | Populate Harness when its first response arrives in an open New session form | Selected |
 
 ## More places and harnesses
 
