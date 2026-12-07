@@ -75,7 +75,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 87 | Include replies with dated and versioned model identifiers in the session cost estimate | Done |
 | 90 | Start an agent with isolated settings in PRoot | Done |
 | 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Done |
-| 94 | Explain a missing folder on the selected computer before starting a session | Selected |
+| 94 | Explain a missing folder on the selected computer before starting a session | In progress |
 
 ## The page
 
