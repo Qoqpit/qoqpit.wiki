@@ -154,6 +154,12 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 153 | Keyboard shortcuts for the page | Selected |
 | 154 | A set-up checklist in Settings | Selected |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
+| 156 | Show a bubble of actions when text is selected in the chat | Selected |
+| 157 | Comment on a selected passage: a quote above the message field | Selected |
+| 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Selected |
+| 159 | Read a selected passage aloud | Selected |
+| 160 | Talk about a selected passage by voice | Selected |
+| 161 | The same selection actions in a note | Selected |
 
 ## More places and harnesses
 
