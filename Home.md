@@ -97,6 +97,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 147 | Let agents in remote places send and answer messages | Selected |
 | 148 | Let a session wake itself at set minutes of the hour | Selected |
 | 149 | Let an agent drive the page of its session | Selected |
+| 162 | A Helpful assistant kind of agent as the worked example | Selected |
 
 ## The page
 
