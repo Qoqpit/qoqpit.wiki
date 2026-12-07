@@ -87,6 +87,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 105 | Wait for a slow agent to show the pasted message before calling it uncertain | Done |
 | 106 | Start Codex ready for the first message in the chosen folder | Done |
 | 107 | Approve Codex's hooks review on Start | In progress |
+| 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | In progress |
 
 ## The page
 
