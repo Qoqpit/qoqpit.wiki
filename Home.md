@@ -86,9 +86,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 103 | Track the Codex model picker from chat through selection or cancellation | Done |
 | 105 | Wait for a slow agent to show the pasted message before calling it uncertain | Done |
 | 106 | Start Codex ready for the first message in the chosen folder | Done |
-| 107 | Approve Codex's hooks review on Start | In progress |
-| 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | In progress |
-| 113 | Offer Claude Code's own models under its own login | In progress |
+| 107 | Approve Codex's hooks review on Start | Done |
+| 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | Done |
+| 113 | Offer Claude Code's own models under its own login | Done |
 | 114 | Switch a session's agent during a conversation | Selected |
 | 127 | Put a session to sleep and wake it | Selected |
 | 135 | Open a side chat beside a session | Selected |
@@ -97,7 +97,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 147 | Let agents in remote places send and answer messages | Selected |
 | 148 | Let a session wake itself at set minutes of the hour | Selected |
 | 149 | Let an agent drive the page of its session | Selected |
-| 162 | A Helpful assistant kind of agent as the worked example | In progress |
+| 162 | A Helpful assistant kind of agent as the worked example | Done |
 
 ## The page
 
