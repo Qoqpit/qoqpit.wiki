@@ -119,6 +119,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 115 | Answer the agent's questions and permission requests from the chat | Selected |
 | 116 | Show images in the chat | Selected |
 | 117 | Show how long the agent has been working and what it is doing now | Selected |
+| 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
+| 119 | Complete commands and mention sessions in the message field | Selected |
+| 120 | Attach files and images to a message and to the terminal | Selected |
+| 121 | Choose the answer length for typed messages | Selected |
 
 ## More places and harnesses
 
