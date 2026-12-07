@@ -109,7 +109,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 35 | Let a session with a model source run on another computer | Done |
 | 43 | Install Python and tmux on a new cloud machine that lacks them | Done |
 | 44 | Give a session its own git worktree | Done |
-| 45 | Run a session in a Podman container on this computer | In progress |
+| 45 | Run a session in a Podman container on this computer | Done |
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Done |
 | 66 | Run the same worker for the local place as for SSH and the cloud | Done |
