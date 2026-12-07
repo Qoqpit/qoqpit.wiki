@@ -117,6 +117,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 111 | Show how full a session's context is and compact it from the page | Selected |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
 | 115 | Answer the agent's questions and permission requests from the chat | Selected |
+| 116 | Show images in the chat | Selected |
+| 117 | Show how long the agent has been working and what it is doing now | Selected |
 
 ## More places and harnesses
 
