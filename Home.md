@@ -94,6 +94,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 88 | Choose the reading voice from the answer the person hears | Done |
 | 89 | Mark changed values in adjacent note table cells | In progress |
 | 91 | Show the correct talk button state after a hands-free conversation stops | Done |
+| 93 | Preserve decimals and dotted version numbers when reading answers aloud | Selected |
 
 ## More places and harnesses
 
