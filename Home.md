@@ -98,6 +98,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 148 | Let a session wake itself at set minutes of the hour | Selected |
 | 149 | Let an agent drive the page of its session | Selected |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
+| 163 | An agent's message is pasted into the recipient's message box but never sent | In progress |
 
 ## The page
 
