@@ -99,6 +99,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 149 | Let an agent drive the page of its session | Selected |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
 | 163 | An agent's message is pasted into the recipient's message box but never sent | In progress |
+| 164 | A message to a Codex session waits forever when its status line wraps | In progress |
 
 ## The page
 
@@ -134,7 +135,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 121 | Choose the answer length for typed messages | Selected |
 | 122 | Recall earlier messages with the arrow keys | Selected |
 | 123 | Rename a session in the page and name it from its conversation | In progress |
-| 124 | Resume an interrupted session from the page | In progress |
+| 124 | Resume an interrupted session from the page | Done |
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
 | 126 | Group and order sessions in the list, with a menu on each row | Selected |
 | 128 | Mark the kind of agent and the harness in a session's row | Selected |
