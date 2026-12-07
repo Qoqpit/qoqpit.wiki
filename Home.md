@@ -79,7 +79,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 94 | Explain a missing folder on the selected computer before starting a session | Done |
 | 96 | Confirm the agent has stopped when ending a session after a lost launch reply | Done |
 | 98 | Explain a Stop pressed before Copilot displays its permission prompt | Done |
-| 99 | Create a missing session folder when Start is pressed | In review |
+| 99 | Create a missing session folder when Start is pressed | Done |
 
 ## The page
 
