@@ -77,7 +77,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Done |
 | 94 | Explain a missing folder on the selected computer before starting a session | In progress |
 | 96 | Confirm the agent has stopped when ending a session after a lost launch reply | In progress |
-| 98 | Explain a Stop pressed before Copilot displays its permission prompt | Selected |
+| 98 | Explain a Stop pressed before Copilot displays its permission prompt | In progress |
 
 ## The page
 
