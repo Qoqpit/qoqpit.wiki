@@ -85,7 +85,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 102 | Show a rejected Claude Code slash command in chat and release the queue | Done |
 | 103 | Track the Codex model picker from chat through selection or cancellation | Done |
 | 105 | Wait for a slow agent to show the pasted message before calling it uncertain | Done |
-| 106 | Start Codex ready for the first message in the chosen folder | In progress |
+| 106 | Start Codex ready for the first message in the chosen folder | Done |
 
 ## The page
 
