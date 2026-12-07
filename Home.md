@@ -76,6 +76,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 90 | Start an agent with isolated settings in PRoot | Done |
 | 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Done |
 | 94 | Explain a missing folder on the selected computer before starting a session | In progress |
+| 96 | Confirm the agent has stopped when ending a session after a lost launch reply | Selected |
 
 ## The page
 
