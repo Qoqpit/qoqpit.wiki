@@ -116,6 +116,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 110 | Change the model, effort and auto-compact of a running session | Selected |
 | 111 | Show how full a session's context is and compact it from the page | Selected |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
+| 115 | Answer the agent's questions and permission requests from the chat | Selected |
 
 ## More places and harnesses
 
