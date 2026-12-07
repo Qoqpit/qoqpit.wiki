@@ -110,6 +110,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
 | 95 | Populate Harness when its first response arrives in an open New session form | Done |
 | 97 | Choose a session folder by browsing the selected computer | Done |
+| 109 | Show a session's model and effort in its header | In progress |
+| 110 | Change the model, effort and auto-compact of a running session | Selected |
 
 ## More places and harnesses
 
