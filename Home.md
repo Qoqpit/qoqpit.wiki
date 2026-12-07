@@ -92,7 +92,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 85 | Show when the current note version was written after a rename or holder change | Done |
 | 86 | Diagnose blank content when reopening a saved note | Done |
 | 88 | Choose the reading voice from the answer the person hears | Done |
-| 89 | Mark changed values in adjacent note table cells | In progress |
+| 89 | Mark changed values in adjacent note table cells | Done |
 | 91 | Show the correct talk button state after a hands-free conversation stops | Done |
 | 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
 
@@ -112,7 +112,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 45 | Run a session in a Podman container on this computer | In progress |
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Done |
-| 66 | Run the same worker for the local place as for SSH and the cloud | In progress |
+| 66 | Run the same worker for the local place as for SSH and the cloud | Done |
 
 ## Closing the first version
 
