@@ -41,6 +41,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 73 | Load a plugin folder as a Python package | Done |
 | 81 | Account for unreadable subprocess coverage in the full check | Done |
 | 83 | Enforce the existing coverage floor before rounding | Done |
+| 100 | Explain full-check coverage variation and give the existing floor headroom | Selected |
 
 ## Running agents
 
