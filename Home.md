@@ -42,7 +42,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 81 | Account for unreadable subprocess coverage in the full check | Done |
 | 83 | Enforce the existing coverage floor before rounding | Done |
 | 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
-| 104 | Work fast: write the task, build it, run the deterministic tests | In progress |
+| 104 | Work fast with deterministic tests only | In progress |
 
 ## Running agents
 
