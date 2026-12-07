@@ -74,7 +74,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 72 | Share one tmux client per terminal and publish size changes | Done |
 | 87 | Include replies with dated and versioned model identifiers in the session cost estimate | Done |
 | 90 | Start an agent with isolated settings in PRoot | Done |
-| 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | In progress |
+| 92 | Diagnose and fix a Claude Code chat message left in the terminal draft with uncertain receipt | Done |
 
 ## The page
 
@@ -94,7 +94,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 88 | Choose the reading voice from the answer the person hears | Done |
 | 89 | Mark changed values in adjacent note table cells | In progress |
 | 91 | Show the correct talk button state after a hands-free conversation stops | Done |
-| 93 | Preserve decimals and dotted version numbers when reading answers aloud | In progress |
+| 93 | Preserve decimals and dotted version numbers when reading answers aloud | Done |
 
 ## More places and harnesses
 
