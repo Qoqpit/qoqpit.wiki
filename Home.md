@@ -204,7 +204,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Done |
 | 66 | Run the same worker for the local place as for SSH and the cloud | Done |
-| 150 | List the places and manage them from the page | Selected |
+| 150 | List the places and manage them from the page | In progress |
 | 151 | Show a place's disk and memory, as a plugin | Done |
 | 152 | Keep a cloud machine awake while it is used | Selected |
 
