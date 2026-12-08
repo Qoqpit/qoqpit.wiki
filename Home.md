@@ -124,8 +124,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 97 | Choose a session folder by browsing the selected computer | Done |
 | 109 | Show a session's model and effort in its header | Done |
 | 110 | Change the model, effort and auto-compact of a running session | Done |
-| 111 | Show how full a session's context is and compact it from the page | Selected |
-| 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Selected |
+| 111 | Show how full a session's context is and compact it from the page | In progress |
+| 112 | Choose effort and permission mode at start, and set them as defaults for each agent | In progress |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
 | 116 | Show images in the chat | Selected |
 | 117 | Show how long the agent has been working and what it is doing now | Selected |
