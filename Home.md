@@ -44,6 +44,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
 | 104 | Work fast with deterministic tests only | Done |
 | 168 | Generate the API schema without starting agent programs | Done |
+| 180 | Make the Claude Code changes test wait for the idle prompt reliably | Selected |
 
 ## Running agents
 
@@ -167,6 +168,22 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
+
+## The look
+
+| # | Task | Status |
+|---|---|---|
+| 169 | Move the page tokens to the reference values | Selected |
+| 170 | Put each session in a card with the reference head and terminal tabs | Selected |
+| 171 | Give the sidebar the reference rows, groups, tabs and state dots | Selected |
+| 172 | Draw answers with the reference headings, code blocks and message foot | Selected |
+| 173 | Show the agent's work as quiet steps with a working mark and separators | Selected |
+| 174 | Turn the message field into a card with the model chip in its bottom row | Selected |
+| 175 | Give the files panel the reference head, rows and file search | Selected |
+| 176 | Give notes a one-line toolbar beside the chat and a quieter list | Selected |
+| 177 | Give dialogs, menus and the toast the reference shape | Selected |
+| 178 | Lay out Settings as the reference pages of cards | Selected |
+| 179 | Replace the voice line with the reference floating orb | Selected |
 
 ## More places and harnesses
 
