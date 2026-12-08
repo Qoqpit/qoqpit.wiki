@@ -97,7 +97,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 136 | Continue a copy of a conversation in a new session | Selected |
 | 146 | Tell the other sessions when a note they hold changes | Selected |
 | 147 | Let agents in remote places send and answer messages | Selected |
-| 148 | Let a session wake itself at set minutes of the hour | In progress |
+| 148 | Let a session wake itself at set minutes of the hour | Done |
 | 149 | Let an agent drive the page of its session | Selected |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
 | 163 | An agent's message is pasted into the recipient's message box but never sent | Done |
