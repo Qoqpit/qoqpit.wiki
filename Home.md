@@ -158,11 +158,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Done |
 | 153 | Keyboard shortcuts for the page | Done |
-| 154 | A set-up checklist in Settings | Selected |
+| 154 | A set-up checklist in Settings | In progress |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 | 156 | Show a bubble of actions when text is selected in the chat | In progress |
 | 157 | Comment on a selected passage: a quote above the message field | Selected |
-| 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Selected |
+| 158 | Copy with a confirmation, and copy buttons on messages and code blocks | In progress |
 | 159 | Read a selected passage aloud | Selected |
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
