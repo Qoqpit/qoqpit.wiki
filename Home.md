@@ -170,6 +170,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
 | 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
+| 183 | Edit a text file in the files panel | Selected |
+| 184 | Show one session alone on the full screen | Selected |
 
 ## The look
 
