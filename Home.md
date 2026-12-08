@@ -129,7 +129,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
 | 116 | Show images in the chat | Selected |
-| 117 | Show how long the agent has been working and what it is doing now | Selected |
+| 117 | Show how long the agent has been working and what it is doing now | In progress |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
 | 119 | Complete commands and mention sessions in the message field | Selected |
 | 120 | Attach files and images to a message and to the terminal | Selected |
