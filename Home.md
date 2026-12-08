@@ -163,7 +163,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 156 | Show a bubble of actions when text is selected in the chat | In progress |
 | 157 | Comment on a selected passage: a quote above the message field | Selected |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | In progress |
-| 159 | Read a selected passage aloud | Selected |
+| 159 | Read a selected passage aloud | In progress |
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
 
