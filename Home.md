@@ -140,7 +140,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
-| 126 | Group and order sessions in the list, with a menu on each row | Selected |
+| 126 | Group and order sessions in the list, with a menu on each row | In progress |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
 | 130 | Open a plain terminal without an agent | In progress |
