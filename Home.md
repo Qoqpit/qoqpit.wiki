@@ -183,7 +183,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 174 | Turn the message field into a card with the model chip in its bottom row | Selected |
 | 175 | Give the files panel the reference head, rows and file search | Selected |
 | 176 | Give notes a one-line toolbar beside the chat and a quieter list | Selected |
-| 177 | Give dialogs, menus and the toast the reference shape | In progress |
+| 177 | Give dialogs, menus and the toast the reference shape | Done |
 | 178 | Lay out Settings as the reference pages of cards | Selected |
 | 179 | Replace the voice line with the reference floating orb | Selected |
 
