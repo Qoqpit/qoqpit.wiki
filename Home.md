@@ -44,7 +44,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
 | 104 | Work fast with deterministic tests only | Done |
 | 168 | Generate the API schema without starting agent programs | Done |
-| 180 | Make the Claude Code changes test wait for the idle prompt reliably | Selected |
+| 180 | Make the Claude Code changes test wait for the idle prompt reliably | In progress |
 
 ## Running agents
 
@@ -173,7 +173,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 
 | # | Task | Status |
 |---|---|---|
-| 169 | Move the page tokens to the reference values | Selected |
+| 169 | Move the page tokens to the reference values | In progress |
 | 170 | Put each session in a card with the reference head and terminal tabs | Selected |
 | 171 | Give the sidebar the reference rows, groups, tabs and state dots | Selected |
 | 172 | Draw answers with the reference headings, code blocks and message foot | Selected |
