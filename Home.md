@@ -43,6 +43,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 83 | Enforce the existing coverage floor before rounding | Done |
 | 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
 | 104 | Work fast with deterministic tests only | Done |
+| 168 | Generate the API schema without starting agent programs | In progress |
 
 ## Running agents
 
