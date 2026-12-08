@@ -142,7 +142,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
 | 126 | Group and order sessions in the list, with a menu on each row | Done |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
-| 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
+| 129 | Resize and collapse the sidebar, and show its indicators and warnings | In progress |
 | 130 | Open a plain terminal without an agent | Done |
 | 131 | Show a session's terminals as tabs | Done |
 | 132 | Open links and copy by dragging in the terminal | Done |
@@ -160,7 +160,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 153 | Keyboard shortcuts for the page | Done |
 | 154 | A set-up checklist in Settings | Selected |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
-| 156 | Show a bubble of actions when text is selected in the chat | Selected |
+| 156 | Show a bubble of actions when text is selected in the chat | In progress |
 | 157 | Comment on a selected passage: a quote above the message field | Selected |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Selected |
 | 159 | Read a selected passage aloud | Selected |
