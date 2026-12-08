@@ -154,7 +154,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 140 | A figure for the voice conversation, and reading a note aloud | Selected |
 | 141 | List all notes, with search and groups | Done |
 | 142 | Let the person edit and create notes | Done |
-| 143 | Show a note's earlier versions and restore one | Selected |
+| 143 | Show a note's earlier versions and restore one | In progress |
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
 | 153 | Keyboard shortcuts for the page | Done |
