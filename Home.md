@@ -95,7 +95,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 127 | Put a session to sleep and wake it | Done |
 | 135 | Open a side chat beside a session | Selected |
 | 136 | Continue a copy of a conversation in a new session | Selected |
-| 146 | Tell the other sessions when a note they hold changes | Selected |
+| 146 | Tell the other sessions when a note they hold changes | In progress |
 | 147 | Let agents in remote places send and answer messages | Selected |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
 | 149 | Let an agent drive the page of its session | Selected |
@@ -151,7 +151,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 132 | Open links and copy by dragging in the terminal | Done |
 | 133 | Browse and read a session's files in a panel | Done |
 | 134 | Make the terminal usable on a touch screen | Selected |
-| 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Selected |
+| 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | In progress |
 | 138 | Voice conversation: speak progress while the agent works | Selected |
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
 | 140 | A figure for the voice conversation, and reading a note aloud | Selected |
