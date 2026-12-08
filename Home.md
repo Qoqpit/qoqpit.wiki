@@ -169,6 +169,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
+| 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
 
 ## The look
 
