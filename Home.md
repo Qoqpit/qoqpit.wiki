@@ -101,7 +101,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 163 | An agent's message is pasted into the recipient's message box but never sent | Done |
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
 | 165 | Approve Copilot's folder-trust question on Start | Done |
-| 167 | A Copilot session in a plain folder still stops at the folder-trust question | In progress |
+| 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
 
 ## The page
 
@@ -130,7 +130,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
 | 116 | Show images in the chat | Selected |
-| 117 | Show how long the agent has been working and what it is doing now | In progress |
+| 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | Selected |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
 | 119 | Complete commands and mention sessions in the message field | Selected |
