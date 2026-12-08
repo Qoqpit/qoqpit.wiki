@@ -157,7 +157,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 143 | Show a note's earlier versions and restore one | Selected |
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
-| 153 | Keyboard shortcuts for the page | In progress |
+| 153 | Keyboard shortcuts for the page | Done |
 | 154 | A set-up checklist in Settings | Selected |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 | 156 | Show a bubble of actions when text is selected in the chat | Selected |
