@@ -92,7 +92,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | Done |
 | 113 | Offer Claude Code's own models under its own login | Done |
 | 114 | Switch a session's agent during a conversation | Selected |
-| 127 | Put a session to sleep and wake it | Selected |
+| 127 | Put a session to sleep and wake it | In progress |
 | 135 | Open a side chat beside a session | Selected |
 | 136 | Continue a copy of a conversation in a new session | Selected |
 | 146 | Tell the other sessions when a note they hold changes | Selected |
@@ -104,7 +104,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
 | 165 | Approve Copilot's folder-trust question on Start | Done |
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
-| 181 | Do not show a session waiting for a question while Qoqpit changes its model | Selected |
+| 181 | Do not show a session waiting for a question while Qoqpit changes its model | In progress |
 
 ## The page
 
