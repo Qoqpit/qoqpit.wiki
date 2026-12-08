@@ -104,7 +104,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
 | 165 | Approve Copilot's folder-trust question on Start | Done |
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
-| 181 | Do not show a session waiting for a question while Qoqpit changes its model | In progress |
+| 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
 
 ## The page
 
