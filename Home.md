@@ -175,13 +175,13 @@ Statuses: Planned, Selected, In progress, In review, Done.
 |---|---|---|
 | 169 | Move the page tokens to the reference values | In progress |
 | 170 | Put each session in a card with the reference head and terminal tabs | Selected |
-| 171 | Give the sidebar the reference rows, groups, tabs and state dots | Selected |
+| 171 | Give the sidebar the reference rows, groups, tabs and state dots | In progress |
 | 172 | Draw answers with the reference headings, code blocks and message foot | Selected |
 | 173 | Show the agent's work as quiet steps with a working mark and separators | Selected |
 | 174 | Turn the message field into a card with the model chip in its bottom row | Selected |
 | 175 | Give the files panel the reference head, rows and file search | Selected |
 | 176 | Give notes a one-line toolbar beside the chat and a quieter list | Selected |
-| 177 | Give dialogs, menus and the toast the reference shape | Selected |
+| 177 | Give dialogs, menus and the toast the reference shape | In progress |
 | 178 | Lay out Settings as the reference pages of cards | Selected |
 | 179 | Replace the voice line with the reference floating orb | Selected |
 
