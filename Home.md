@@ -44,7 +44,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
 | 104 | Work fast with deterministic tests only | Done |
 | 168 | Generate the API schema without starting agent programs | Done |
-| 180 | Make the Claude Code changes test wait for the idle prompt reliably | In progress |
+| 180 | Make the Claude Code changes test wait for the idle prompt reliably | Done |
 
 ## Running agents
 
@@ -104,6 +104,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
 | 165 | Approve Copilot's folder-trust question on Start | Done |
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
+| 181 | Do not show a session waiting for a question while Qoqpit changes its model | Selected |
 
 ## The page
 
