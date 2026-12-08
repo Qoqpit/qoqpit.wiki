@@ -146,7 +146,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 130 | Open a plain terminal without an agent | Done |
 | 131 | Show a session's terminals as tabs | Done |
 | 132 | Open links and copy by dragging in the terminal | Done |
-| 133 | Browse and read a session's files in a panel | Selected |
+| 133 | Browse and read a session's files in a panel | In progress |
 | 134 | Make the terminal usable on a touch screen | Selected |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Selected |
 | 138 | Voice conversation: speak progress while the agent works | Selected |
@@ -156,7 +156,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 142 | Let the person edit and create notes | Done |
 | 143 | Show a note's earlier versions and restore one | Done |
 | 144 | Let an agent show a note and point at a part of it | Selected |
-| 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
+| 145 | Download a note as a PDF, view its pictures, and set its text size | In progress |
 | 153 | Keyboard shortcuts for the page | Done |
 | 154 | A set-up checklist in Settings | Selected |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
