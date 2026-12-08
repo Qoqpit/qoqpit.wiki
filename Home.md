@@ -180,7 +180,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 171 | Give the sidebar the reference rows, groups, tabs and state dots | Done |
 | 172 | Draw answers with the reference headings, code blocks and message foot | Done |
 | 173 | Show the agent's work as quiet steps with a working mark and separators | In progress |
-| 174 | Turn the message field into a card with the model chip in its bottom row | Selected |
+| 174 | Turn the message field into a card with the model chip in its bottom row | In progress |
 | 175 | Give the files panel the reference head, rows and file search | Selected |
 | 176 | Give notes a one-line toolbar beside the chat and a quieter list | Selected |
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
