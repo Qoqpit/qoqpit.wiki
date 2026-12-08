@@ -134,7 +134,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 120 | Attach files and images to a message and to the terminal | Selected |
 | 121 | Choose the answer length for typed messages | Selected |
 | 122 | Recall earlier messages with the arrow keys | Selected |
-| 123 | Rename a session in the page and name it from its conversation | In progress |
+| 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
 | 126 | Group and order sessions in the list, with a menu on each row | Selected |
