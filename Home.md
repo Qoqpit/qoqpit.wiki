@@ -140,7 +140,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
 | 125 | Choose the kind of agent and a first message in the New session form | Selected |
-| 126 | Group and order sessions in the list, with a menu on each row | In progress |
+| 126 | Group and order sessions in the list, with a menu on each row | Done |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
 | 130 | Open a plain terminal without an agent | Done |
@@ -153,7 +153,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
 | 140 | A figure for the voice conversation, and reading a note aloud | Selected |
 | 141 | List all notes, with search and groups | Done |
-| 142 | Let the person edit and create notes | In progress |
+| 142 | Let the person edit and create notes | Done |
 | 143 | Show a note's earlier versions and restore one | Selected |
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
