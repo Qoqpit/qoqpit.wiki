@@ -145,7 +145,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
 | 130 | Open a plain terminal without an agent | Done |
 | 131 | Show a session's terminals as tabs | Done |
-| 132 | Open links and copy by dragging in the terminal | In progress |
+| 132 | Open links and copy by dragging in the terminal | Done |
 | 133 | Browse and read a session's files in a panel | Selected |
 | 134 | Make the terminal usable on a touch screen | Selected |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Selected |
