@@ -143,7 +143,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 126 | Group and order sessions in the list, with a menu on each row | Selected |
 | 128 | Mark the kind of agent and the harness in a session's row | In progress |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
-| 130 | Open a plain terminal without an agent | Selected |
+| 130 | Open a plain terminal without an agent | In progress |
 | 131 | Show a session's terminals as tabs | Selected |
 | 132 | Open links and copy by dragging in the terminal | Selected |
 | 133 | Browse and read a session's files in a panel | Selected |
@@ -157,7 +157,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 143 | Show a note's earlier versions and restore one | Selected |
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
-| 153 | Keyboard shortcuts for the page | Selected |
+| 153 | Keyboard shortcuts for the page | In progress |
 | 154 | A set-up checklist in Settings | Selected |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 | 156 | Show a bubble of actions when text is selected in the chat | Selected |
