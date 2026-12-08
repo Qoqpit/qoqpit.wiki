@@ -151,7 +151,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 138 | Voice conversation: speak progress while the agent works | Selected |
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
 | 140 | A figure for the voice conversation, and reading a note aloud | Selected |
-| 141 | List all notes, with search and groups | Selected |
+| 141 | List all notes, with search and groups | In progress |
 | 142 | Let the person edit and create notes | Selected |
 | 143 | Show a note's earlier versions and restore one | Selected |
 | 144 | Let an agent show a note and point at a part of it | Selected |
