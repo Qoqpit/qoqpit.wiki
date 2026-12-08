@@ -144,7 +144,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Selected |
 | 130 | Open a plain terminal without an agent | Done |
-| 131 | Show a session's terminals as tabs | In progress |
+| 131 | Show a session's terminals as tabs | Done |
 | 132 | Open links and copy by dragging in the terminal | Selected |
 | 133 | Browse and read a session's files in a panel | Selected |
 | 134 | Make the terminal usable on a touch screen | Selected |
