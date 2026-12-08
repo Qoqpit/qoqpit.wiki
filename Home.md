@@ -100,7 +100,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
 | 163 | An agent's message is pasted into the recipient's message box but never sent | Done |
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
-| 165 | Approve Copilot's folder-trust question on Start | Selected |
+| 165 | Approve Copilot's folder-trust question on Start | In progress |
 
 ## The page
 
