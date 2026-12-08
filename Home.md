@@ -153,7 +153,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
 | 140 | A figure for the voice conversation, and reading a note aloud | Selected |
 | 141 | List all notes, with search and groups | Done |
-| 142 | Let the person edit and create notes | Selected |
+| 142 | Let the person edit and create notes | In progress |
 | 143 | Show a note's earlier versions and restore one | Selected |
 | 144 | Let an agent show a note and point at a part of it | Selected |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Selected |
