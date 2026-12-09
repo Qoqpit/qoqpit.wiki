@@ -99,7 +99,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 114 | Switch a session's agent during a conversation | Done |
 | 127 | Put a session to sleep and wake it | Done |
 | 135 | Open a side chat beside a session | Done |
-| 136 | Continue a copy of a conversation in a new session | In progress |
+| 136 | Continue a copy of a conversation in a new session | Done |
 | 146 | Tell the other sessions when a note they hold changes | Done |
 | 147 | Let agents in remote places send and answer messages | Done |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
@@ -144,7 +144,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
 | 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
-| 166 | Show an automatic compaction and background work that outlives the answer | In progress |
+| 166 | Show an automatic compaction and background work that outlives the answer | Done |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Done |
 | 119 | Complete commands and mention sessions in the message field | Done |
 | 120 | Attach files and images to a message and to the terminal | Done |
