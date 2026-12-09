@@ -100,7 +100,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 146 | Tell the other sessions when a note they hold changes | In progress |
 | 147 | Let agents in remote places send and answer messages | In progress |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
-| 149 | Let an agent drive the page of its session | Selected |
+| 149 | Let an agent drive the page of its session | In progress |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
 | 163 | An agent's message is pasted into the recipient's message box but never sent | Done |
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 166 | Show an automatic compaction and background work that outlives the answer | In progress |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Done |
 | 119 | Complete commands and mention sessions in the message field | Done |
-| 120 | Attach files and images to a message and to the terminal | In progress |
+| 120 | Attach files and images to a message and to the terminal | Done |
 | 121 | Choose the answer length for typed messages | Done |
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
@@ -154,19 +154,19 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 131 | Show a session's terminals as tabs | Done |
 | 132 | Open links and copy by dragging in the terminal | Done |
 | 133 | Browse and read a session's files in a panel | Done |
-| 134 | Make the terminal usable on a touch screen | In progress |
+| 134 | Make the terminal usable on a touch screen | Done |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | In progress |
 | 138 | Voice conversation: speak progress while the agent works | Selected |
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
-| 140 | A figure for the voice conversation, and reading a note aloud | In progress |
+| 140 | A figure for the voice conversation, and reading a note aloud | Done |
 | 141 | List all notes, with search and groups | Done |
 | 142 | Let the person edit and create notes | Done |
 | 143 | Show a note's earlier versions and restore one | Done |
-| 144 | Let an agent show a note and point at a part of it | Selected |
+| 144 | Let an agent show a note and point at a part of it | In progress |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Done |
 | 153 | Keyboard shortcuts for the page | Done |
 | 154 | A set-up checklist in Settings | Done |
-| 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
+| 155 | A phone layout, the page as an app, and a notification when a session waits | In progress |
 | 156 | Show a bubble of actions when text is selected in the chat | Done |
 | 157 | Comment on a selected passage: a quote above the message field | Done |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Done |
@@ -193,7 +193,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
 | 178 | Lay out Settings as the reference pages of cards | Done |
 | 179 | Replace the voice line with the reference floating orb | Done |
-| 189 | Keep a note's title readable on a phone | Selected |
+| 189 | Keep a note's title readable on a phone | Done |
 
 ## More places and harnesses
 
