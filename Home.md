@@ -49,7 +49,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 187 | Run the tests of the full check side by side | Done |
 | 192 | Make the stalled SSH worker test pass every time | Done |
 | 193 | Make the terminal colour test pass every time | Done |
-| 203 | Make the Codex side chat test pass every time | Selected |
+| 203 | Make the Codex side chat test pass every time | In progress |
 
 ## Running agents
 
@@ -113,7 +113,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 188 | Confirm a long pasted message in Copilot | Done |
 | 190 | Keep a note change notice when the write lands as the agent finishes | Done |
 | 191 | Let an agent drive the page from a remote place | Selected |
-| 200 | Start every harness in its most permissive mode and confirm its prompts | Selected |
+| 200 | Start every harness in its most permissive mode and confirm its prompts | In progress |
 | 207 | Keep a session's folder as a full path | Done |
 
 ## The page
@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 110 | Change the model, effort and auto-compact of a running session | Done |
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
-| 115 | Answer the agent's questions and permission requests from the chat | In progress |
+| 115 | Answer the agent's questions and permission requests from the chat | Paused |
 | 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | Done |
@@ -203,26 +203,26 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 178 | Lay out Settings as the reference pages of cards | Done |
 | 179 | Replace the voice line with the reference floating orb | Done |
 | 189 | Keep a note's title readable on a phone | Done |
-| 195 | Mark sessions with their harness logos | Selected |
-| 196 | Start a session with few choices and defaults from Settings | Selected |
-| 197 | Give attaching a note a note icon, not a paperclip | Selected |
-| 198 | Give the message box's plus the reference choices and order | Selected |
-| 199 | Show models by name alone in the model menu | Selected |
-| 201 | Default to very short answers and hide the length note | Selected |
-| 206 | Switch the session's view from one button with a menu | Selected |
-| 208 | Remove Open in a window from the Files panel | Selected |
-| 210 | Design a lighter session header | Selected |
-| 211 | Show a session's details under Properties | Selected |
-| 212 | Open a session in the chat view | Selected |
-| 213 | Make the Copilot unconfirmed-model test pass every time | Selected |
+| 195 | Mark sessions with their harness logos | In progress |
+| 196 | Start a session with few choices and defaults from Settings | In progress |
+| 197 | Give attaching a note a note icon, not a paperclip | In progress |
+| 198 | Give the message box's plus the reference choices and order | In progress |
+| 199 | Show models by name alone in the model menu | In progress |
+| 201 | Default to very short answers and hide the length note | In progress |
+| 206 | Switch the session's view from one button with a menu | In progress |
+| 208 | Remove Open in a window from the Files panel | In progress |
+| 210 | Design a lighter session header | In progress |
+| 211 | Show a session's details under Properties | In progress |
+| 212 | Open a session in the chat view | In progress |
+| 213 | Make the Copilot unconfirmed-model test pass every time | In progress |
 | 214 | Offer a local voice on the computer's own processor | Done |
 | 215 | Make the SSH liveness tests pass under load | Done |
-| 216 | Make the activity line test pass under load | Selected |
-| 217 | Make the local terminal folder test pass under load | Selected |
-| 218 | Make the SSH test helper's port and the follow backoff test reliable | Selected |
+| 216 | Make the activity line test pass under load | In progress |
+| 217 | Make the local terminal folder test pass under load | In progress |
+| 218 | Make the SSH test helper's port and the follow backoff test reliable | In progress |
 | 219 | Say when an agent is not signed in | Selected |
-| 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
-| 205 | Add a model source in a few clicks | Selected |
+| 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
+| 205 | Add a model source in a few clicks | In progress |
 
 ## More places and harnesses
 
