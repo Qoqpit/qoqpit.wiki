@@ -49,6 +49,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 187 | Run the tests of the full check side by side | Done |
 | 192 | Make the stalled SSH worker test pass every time | Selected |
 | 193 | Make the terminal colour test pass every time | Selected |
+| 203 | Make the Codex side chat test pass every time | Selected |
 
 ## Running agents
 
@@ -182,6 +183,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 184 | Show one session alone on the full screen | Done |
 | 185 | Read a note aloud from its toolbar | Done |
 | 194 | Load plugin screens through the cloud gateway | In progress |
+| 204 | Choose the voice engine in Settings | Selected |
 
 ## The look
 
