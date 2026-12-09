@@ -185,7 +185,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 185 | Read a note aloud from its toolbar | Done |
 | 194 | Load plugin screens through the cloud gateway | In progress |
 | 204 | Choose the voice engine in Settings | Selected |
-| 209 | Make a note's PDF when the browser cannot start its sandbox | Selected |
+| 209 | Make a note's PDF when the browser cannot start its sandbox | Done |
 
 ## The look
 
