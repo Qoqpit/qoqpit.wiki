@@ -200,6 +200,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 189 | Keep a note's title readable on a phone | Done |
 | 195 | Mark sessions with their harness logos | Selected |
 | 196 | Start a session with few choices and defaults from Settings | Selected |
+| 197 | Give attaching a note a note icon, not a paperclip | Selected |
 
 ## More places and harnesses
 
