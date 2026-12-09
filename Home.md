@@ -205,6 +205,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 198 | Give the message box's plus the reference choices and order | Selected |
 | 199 | Show models by name alone in the model menu | Selected |
 | 201 | Default to very short answers and hide the length note | Selected |
+| 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 
 ## More places and harnesses
 
