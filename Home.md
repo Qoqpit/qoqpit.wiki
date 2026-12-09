@@ -112,7 +112,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
 | 188 | Confirm a long pasted message in Copilot | Done |
 | 190 | Keep a note change notice when the write lands as the agent finishes | Done |
-| 191 | Let an agent drive the page from a remote place | Selected |
+| 191 | Let an agent drive the page from a remote place | In progress |
 | 200 | Start every harness in its most permissive mode and confirm its prompts | Done |
 | 207 | Keep a session's folder as a full path | Done |
 
@@ -222,11 +222,12 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 218 | Make the SSH test helper's port and the follow backoff test reliable | Done |
 | 219 | Say when an agent is not signed in | Done |
 | 220 | Make the prepared cloud check test reliable | Done |
-| 221 | Make the status line compaction test reliable | In progress |
+| 221 | Make the status line compaction test reliable | Done |
 | 222 | Say a terminal is gone when it is ended twice | In progress |
-| 223 | Find the test that leaves a subprocess running | Selected |
-| 224 | Make the third SSH lifetime test pass under load | Selected |
+| 223 | Find the test that leaves a subprocess running | In progress |
+| 224 | Make the third SSH lifetime test pass under load | In progress |
 | 225 | List a worker's terminals when its tmux has none | Selected |
+| 226 | Make the kept-message retry test wait for the message | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
 | 205 | Add a model source in a few clicks | In progress |
 
