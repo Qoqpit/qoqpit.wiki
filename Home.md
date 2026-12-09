@@ -204,6 +204,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 197 | Give attaching a note a note icon, not a paperclip | Selected |
 | 198 | Give the message box's plus the reference choices and order | Selected |
 | 199 | Show models by name alone in the model menu | Selected |
+| 201 | Default to very short answers and hide the length note | Selected |
 
 ## More places and harnesses
 
