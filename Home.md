@@ -220,6 +220,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 216 | Make the activity line test pass under load | Selected |
 | 217 | Make the local terminal folder test pass under load | Selected |
 | 218 | Make the SSH test helper's port and the follow backoff test reliable | Selected |
+| 219 | Say when an agent is not signed in | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
