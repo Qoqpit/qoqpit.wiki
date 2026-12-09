@@ -49,7 +49,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 187 | Run the tests of the full check side by side | Done |
 | 192 | Make the stalled SSH worker test pass every time | Done |
 | 193 | Make the terminal colour test pass every time | Done |
-| 203 | Make the Codex side chat test pass every time | In progress |
+| 203 | Make the Codex side chat test pass every time | Done |
 
 ## Running agents
 
@@ -222,6 +222,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 218 | Make the SSH test helper's port and the follow backoff test reliable | Done |
 | 219 | Say when an agent is not signed in | Selected |
 | 220 | Make the prepared cloud check test reliable | Selected |
+| 221 | Make the status line compaction test reliable | Selected |
+| 222 | Say a terminal is gone when it is ended twice | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
 | 205 | Add a model source in a few clicks | In progress |
 
