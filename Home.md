@@ -113,7 +113,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 188 | Confirm a long pasted message in Copilot | Done |
 | 190 | Keep a note change notice when the write lands as the agent finishes | Done |
 | 191 | Let an agent drive the page from a remote place | Selected |
-| 200 | Start every harness in its most permissive mode and confirm its prompts | In progress |
+| 200 | Start every harness in its most permissive mode and confirm its prompts | Done |
 | 207 | Keep a session's folder as a full path | Done |
 
 ## The page
@@ -221,6 +221,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 217 | Make the local terminal folder test pass under load | In progress |
 | 218 | Make the SSH test helper's port and the follow backoff test reliable | In progress |
 | 219 | Say when an agent is not signed in | Selected |
+| 220 | Make the prepared cloud check test reliable | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
 | 205 | Add a model source in a few clicks | In progress |
 
