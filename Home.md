@@ -203,17 +203,17 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 178 | Lay out Settings as the reference pages of cards | Done |
 | 179 | Replace the voice line with the reference floating orb | Done |
 | 189 | Keep a note's title readable on a phone | Done |
-| 195 | Mark sessions with their harness logos | In progress |
+| 195 | Mark sessions with their harness logos | Done |
 | 196 | Start a session with few choices and defaults from Settings | In progress |
-| 197 | Give attaching a note a note icon, not a paperclip | In progress |
-| 198 | Give the message box's plus the reference choices and order | In progress |
-| 199 | Show models by name alone in the model menu | In progress |
-| 201 | Default to very short answers and hide the length note | In progress |
-| 206 | Switch the session's view from one button with a menu | In progress |
-| 208 | Remove Open in a window from the Files panel | In progress |
+| 197 | Give attaching a note a note icon, not a paperclip | Done |
+| 198 | Give the message box's plus the reference choices and order | Done |
+| 199 | Show models by name alone in the model menu | Done |
+| 201 | Default to very short answers and hide the length note | Done |
+| 206 | Switch the session's view from one button with a menu | Done |
+| 208 | Remove Open in a window from the Files panel | Done |
 | 210 | Design a lighter session header | In progress |
-| 211 | Show a session's details under Properties | In progress |
-| 212 | Open a session in the chat view | In progress |
+| 211 | Show a session's details under Properties | Done |
+| 212 | Open a session in the chat view | Done |
 | 213 | Make the Copilot unconfirmed-model test pass every time | Done |
 | 214 | Offer a local voice on the computer's own processor | Done |
 | 215 | Make the SSH liveness tests pass under load | Done |
