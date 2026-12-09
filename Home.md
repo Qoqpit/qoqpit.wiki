@@ -47,7 +47,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 180 | Make the Claude Code changes test wait for the idle prompt reliably | Done |
 | 186 | Make the six noisy tests of the full check pass every time | Done |
 | 187 | Run the tests of the full check side by side | Done |
-| 192 | Make the stalled SSH worker test pass every time | Selected |
+| 192 | Make the stalled SSH worker test pass every time | Done |
 | 193 | Make the terminal colour test pass every time | Selected |
 | 203 | Make the Codex side chat test pass every time | Selected |
 
