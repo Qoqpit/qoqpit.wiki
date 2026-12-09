@@ -216,6 +216,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 212 | Open a session in the chat view | Selected |
 | 213 | Make the Copilot unconfirmed-model test pass every time | Selected |
 | 214 | Offer a local voice on the computer's own processor | Selected |
+| 215 | Make the SSH liveness tests pass under load | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
