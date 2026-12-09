@@ -168,7 +168,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Done |
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | In progress |
-| 161 | The same selection actions in a note | Selected |
+| 161 | The same selection actions in a note | In progress |
 | 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
 | 183 | Edit a text file in the files panel | In progress |
 | 184 | Show one session alone on the full screen | Done |
