@@ -199,6 +199,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 179 | Replace the voice line with the reference floating orb | Done |
 | 189 | Keep a note's title readable on a phone | Done |
 | 195 | Mark sessions with their harness logos | Selected |
+| 196 | Start a session with few choices and defaults from Settings | Selected |
 
 ## More places and harnesses
 
