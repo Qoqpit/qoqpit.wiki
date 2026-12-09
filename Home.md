@@ -103,7 +103,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 146 | Tell the other sessions when a note they hold changes | Done |
 | 147 | Let agents in remote places send and answer messages | Done |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
-| 149 | Let an agent drive the page of its session | In progress |
+| 149 | Let an agent drive the page of its session | Done |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
 | 163 | An agent's message is pasted into the recipient's message box but never sent | Done |
 | 164 | A message to a Codex session waits forever when its status line wraps | Done |
@@ -168,11 +168,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 141 | List all notes, with search and groups | Done |
 | 142 | Let the person edit and create notes | Done |
 | 143 | Show a note's earlier versions and restore one | Done |
-| 144 | Let an agent show a note and point at a part of it | In progress |
+| 144 | Let an agent show a note and point at a part of it | Done |
 | 145 | Download a note as a PDF, view its pictures, and set its text size | Done |
 | 153 | Keyboard shortcuts for the page | Done |
 | 154 | A set-up checklist in Settings | Done |
-| 155 | A phone layout, the page as an app, and a notification when a session waits | In progress |
+| 155 | A phone layout, the page as an app, and a notification when a session waits | Done |
 | 156 | Show a bubble of actions when text is selected in the chat | Done |
 | 157 | Comment on a selected passage: a quote above the message field | Done |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Done |
@@ -214,6 +214,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 210 | Design a lighter session header | Selected |
 | 211 | Show a session's details under Properties | Selected |
 | 212 | Open a session in the chat view | Selected |
+| 213 | Make the Copilot unconfirmed-model test pass every time | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
