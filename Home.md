@@ -47,6 +47,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 180 | Make the Claude Code changes test wait for the idle prompt reliably | Done |
 | 186 | Make the six noisy tests of the full check pass every time | Done |
 | 187 | Run the tests of the full check side by side | Done |
+| 192 | Make the stalled SSH worker test pass every time | Selected |
 
 ## Running agents
 
@@ -109,6 +110,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
 | 188 | Confirm a long pasted message in Copilot | In progress |
 | 190 | Keep a note change notice when the write lands as the agent finishes | In progress |
+| 191 | Let an agent drive the page from a remote place | Selected |
 
 ## The page
 
