@@ -96,7 +96,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 135 | Open a side chat beside a session | Selected |
 | 136 | Continue a copy of a conversation in a new session | Selected |
 | 146 | Tell the other sessions when a note they hold changes | In progress |
-| 147 | Let agents in remote places send and answer messages | Selected |
+| 147 | Let agents in remote places send and answer messages | In progress |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
 | 149 | Let an agent drive the page of its session | Selected |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
@@ -170,8 +170,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
 | 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
-| 183 | Edit a text file in the files panel | Selected |
-| 184 | Show one session alone on the full screen | Selected |
+| 183 | Edit a text file in the files panel | In progress |
+| 184 | Show one session alone on the full screen | In progress |
 
 ## The look
 
@@ -183,11 +183,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 172 | Draw answers with the reference headings, code blocks and message foot | Done |
 | 173 | Show the agent's work as quiet steps with a working mark and separators | In progress |
 | 174 | Turn the message field into a card with the model chip in its bottom row | In progress |
-| 175 | Give the files panel the reference head, rows and file search | Selected |
-| 176 | Give notes a one-line toolbar beside the chat and a quieter list | Selected |
+| 175 | Give the files panel the reference head, rows and file search | In progress |
+| 176 | Give notes a one-line toolbar beside the chat and a quieter list | In progress |
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
-| 178 | Lay out Settings as the reference pages of cards | Selected |
-| 179 | Replace the voice line with the reference floating orb | Selected |
+| 178 | Lay out Settings as the reference pages of cards | In progress |
+| 179 | Replace the voice line with the reference floating orb | In progress |
 
 ## More places and harnesses
 
