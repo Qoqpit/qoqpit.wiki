@@ -184,7 +184,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 184 | Show one session alone on the full screen | Done |
 | 185 | Read a note aloud from its toolbar | Done |
 | 194 | Load plugin screens through the cloud gateway | Done |
-| 204 | Choose the voice engine in Settings | Selected |
+| 204 | Choose the voice engine in Settings | Done |
 | 209 | Make a note's PDF when the browser cannot start its sandbox | Done |
 
 ## The look
@@ -215,8 +215,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 211 | Show a session's details under Properties | Selected |
 | 212 | Open a session in the chat view | Selected |
 | 213 | Make the Copilot unconfirmed-model test pass every time | Selected |
-| 214 | Offer a local voice on the computer's own processor | Selected |
+| 214 | Offer a local voice on the computer's own processor | Done |
 | 215 | Make the SSH liveness tests pass under load | Selected |
+| 216 | Make the activity line test pass under load | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
