@@ -114,7 +114,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 190 | Keep a note change notice when the write lands as the agent finishes | Done |
 | 191 | Let an agent drive the page from a remote place | Selected |
 | 200 | Start every harness in its most permissive mode and confirm its prompts | Selected |
-| 207 | Keep a session's folder as a full path | Selected |
+| 207 | Keep a session's folder as a full path | In progress |
 
 ## The page
 
@@ -185,6 +185,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 185 | Read a note aloud from its toolbar | Done |
 | 194 | Load plugin screens through the cloud gateway | In progress |
 | 204 | Choose the voice engine in Settings | Selected |
+| 209 | Make a note's PDF when the browser cannot start its sandbox | Selected |
 
 ## The look
 
