@@ -183,7 +183,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 183 | Edit a text file in the files panel | Done |
 | 184 | Show one session alone on the full screen | Done |
 | 185 | Read a note aloud from its toolbar | Done |
-| 194 | Load plugin screens through the cloud gateway | In progress |
+| 194 | Load plugin screens through the cloud gateway | Done |
 | 204 | Choose the voice engine in Settings | Selected |
 | 209 | Make a note's PDF when the browser cannot start its sandbox | Done |
 
