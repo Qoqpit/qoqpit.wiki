@@ -45,6 +45,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 104 | Work fast with deterministic tests only | Done |
 | 168 | Generate the API schema without starting agent programs | Done |
 | 180 | Make the Claude Code changes test wait for the idle prompt reliably | Done |
+| 186 | Make the six noisy tests of the full check pass every time | In progress |
+| 187 | Run the tests of the full check side by side | In progress |
 
 ## Running agents
 
