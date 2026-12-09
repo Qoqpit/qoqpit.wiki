@@ -211,7 +211,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 201 | Default to very short answers and hide the length note | Done |
 | 206 | Switch the session's view from one button with a menu | Done |
 | 208 | Remove Open in a window from the Files panel | Done |
-| 210 | Design a lighter session header | In progress |
+| 210 | Design a lighter session header | Done |
 | 211 | Show a session's details under Properties | Done |
 | 212 | Open a session in the chat view | Done |
 | 213 | Make the Copilot unconfirmed-model test pass every time | Done |
