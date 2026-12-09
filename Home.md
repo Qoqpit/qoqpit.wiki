@@ -91,9 +91,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 107 | Approve Codex's hooks review on Start | Done |
 | 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | Done |
 | 113 | Offer Claude Code's own models under its own login | Done |
-| 114 | Switch a session's agent during a conversation | Selected |
+| 114 | Switch a session's agent during a conversation | In progress |
 | 127 | Put a session to sleep and wake it | Done |
-| 135 | Open a side chat beside a session | Selected |
+| 135 | Open a side chat beside a session | In progress |
 | 136 | Continue a copy of a conversation in a new session | Selected |
 | 146 | Tell the other sessions when a note they hold changes | In progress |
 | 147 | Let agents in remote places send and answer messages | In progress |
@@ -138,7 +138,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
 | 119 | Complete commands and mention sessions in the message field | Selected |
 | 120 | Attach files and images to a message and to the terminal | Selected |
-| 121 | Choose the answer length for typed messages | Selected |
+| 121 | Choose the answer length for typed messages | In progress |
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
@@ -164,14 +164,15 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 154 | A set-up checklist in Settings | Done |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 | 156 | Show a bubble of actions when text is selected in the chat | Done |
-| 157 | Comment on a selected passage: a quote above the message field | Selected |
+| 157 | Comment on a selected passage: a quote above the message field | In progress |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Done |
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | Selected |
 | 161 | The same selection actions in a note | Selected |
 | 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
 | 183 | Edit a text file in the files panel | In progress |
-| 184 | Show one session alone on the full screen | In progress |
+| 184 | Show one session alone on the full screen | Done |
+| 185 | Read a note aloud from its toolbar | In progress |
 
 ## The look
 
@@ -183,8 +184,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 172 | Draw answers with the reference headings, code blocks and message foot | Done |
 | 173 | Show the agent's work as quiet steps with a working mark and separators | Done |
 | 174 | Turn the message field into a card with the model chip in its bottom row | Done |
-| 175 | Give the files panel the reference head, rows and file search | In progress |
-| 176 | Give notes a one-line toolbar beside the chat and a quieter list | In progress |
+| 175 | Give the files panel the reference head, rows and file search | Done |
+| 176 | Give notes a one-line toolbar beside the chat and a quieter list | Done |
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
 | 178 | Lay out Settings as the reference pages of cards | In progress |
 | 179 | Replace the voice line with the reference floating orb | In progress |
