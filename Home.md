@@ -201,6 +201,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 195 | Mark sessions with their harness logos | Selected |
 | 196 | Start a session with few choices and defaults from Settings | Selected |
 | 197 | Give attaching a note a note icon, not a paperclip | Selected |
+| 198 | Give the message box's plus the reference choices and order | Selected |
+| 199 | Show models by name alone in the model menu | Selected |
 
 ## More places and harnesses
 
