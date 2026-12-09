@@ -96,7 +96,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 114 | Switch a session's agent during a conversation | In progress |
 | 127 | Put a session to sleep and wake it | Done |
 | 135 | Open a side chat beside a session | In progress |
-| 136 | Continue a copy of a conversation in a new session | Selected |
+| 136 | Continue a copy of a conversation in a new session | In progress |
 | 146 | Tell the other sessions when a note they hold changes | In progress |
 | 147 | Let agents in remote places send and answer messages | In progress |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
@@ -134,17 +134,18 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
-| 116 | Show images in the chat | Selected |
+| 188 | Confirm a long pasted message in Copilot | In progress |
+| 116 | Show images in the chat | In progress |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
-| 166 | Show an automatic compaction and background work that outlives the answer | Selected |
-| 118 | Colour code, show dates and remember where the chat was scrolled | Selected |
-| 119 | Complete commands and mention sessions in the message field | Selected |
+| 166 | Show an automatic compaction and background work that outlives the answer | In progress |
+| 118 | Colour code, show dates and remember where the chat was scrolled | Done |
+| 119 | Complete commands and mention sessions in the message field | Done |
 | 120 | Attach files and images to a message and to the terminal | Selected |
-| 121 | Choose the answer length for typed messages | In progress |
+| 121 | Choose the answer length for typed messages | Done |
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
-| 125 | Choose the kind of agent and a first message in the New session form | Selected |
+| 125 | Choose the kind of agent and a first message in the New session form | In progress |
 | 126 | Group and order sessions in the list, with a menu on each row | Done |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Done |
@@ -166,15 +167,15 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 154 | A set-up checklist in Settings | Done |
 | 155 | A phone layout, the page as an app, and a notification when a session waits | Selected |
 | 156 | Show a bubble of actions when text is selected in the chat | Done |
-| 157 | Comment on a selected passage: a quote above the message field | In progress |
+| 157 | Comment on a selected passage: a quote above the message field | Done |
 | 158 | Copy with a confirmation, and copy buttons on messages and code blocks | Done |
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | In progress |
-| 161 | The same selection actions in a note | In progress |
-| 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
-| 183 | Edit a text file in the files panel | In progress |
+| 161 | The same selection actions in a note | Done |
+| 182 | Keep the chat at its end when content grows after the page scrolled | In progress |
+| 183 | Edit a text file in the files panel | Done |
 | 184 | Show one session alone on the full screen | Done |
-| 185 | Read a note aloud from its toolbar | In progress |
+| 185 | Read a note aloud from its toolbar | Done |
 
 ## The look
 
@@ -189,8 +190,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 175 | Give the files panel the reference head, rows and file search | Done |
 | 176 | Give notes a one-line toolbar beside the chat and a quieter list | Done |
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
-| 178 | Lay out Settings as the reference pages of cards | In progress |
-| 179 | Replace the voice line with the reference floating orb | In progress |
+| 178 | Lay out Settings as the reference pages of cards | Done |
+| 179 | Replace the voice line with the reference floating orb | Done |
 
 ## More places and harnesses
 
