@@ -214,12 +214,12 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 210 | Design a lighter session header | In progress |
 | 211 | Show a session's details under Properties | In progress |
 | 212 | Open a session in the chat view | In progress |
-| 213 | Make the Copilot unconfirmed-model test pass every time | In progress |
+| 213 | Make the Copilot unconfirmed-model test pass every time | Done |
 | 214 | Offer a local voice on the computer's own processor | Done |
 | 215 | Make the SSH liveness tests pass under load | Done |
-| 216 | Make the activity line test pass under load | In progress |
-| 217 | Make the local terminal folder test pass under load | In progress |
-| 218 | Make the SSH test helper's port and the follow backoff test reliable | In progress |
+| 216 | Make the activity line test pass under load | Done |
+| 217 | Make the local terminal folder test pass under load | Done |
+| 218 | Make the SSH test helper's port and the follow backoff test reliable | Done |
 | 219 | Say when an agent is not signed in | Selected |
 | 220 | Make the prepared cloud check test reliable | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
