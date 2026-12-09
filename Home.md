@@ -48,6 +48,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 186 | Make the six noisy tests of the full check pass every time | Done |
 | 187 | Run the tests of the full check side by side | Done |
 | 192 | Make the stalled SSH worker test pass every time | Selected |
+| 193 | Make the terminal colour test pass every time | Selected |
 
 ## Running agents
 
@@ -94,12 +95,12 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 107 | Approve Codex's hooks review on Start | Done |
 | 108 | Approve folder trust on Start also inside a repository and for a project with its own settings | Done |
 | 113 | Offer Claude Code's own models under its own login | Done |
-| 114 | Switch a session's agent during a conversation | In progress |
+| 114 | Switch a session's agent during a conversation | Done |
 | 127 | Put a session to sleep and wake it | Done |
-| 135 | Open a side chat beside a session | In progress |
+| 135 | Open a side chat beside a session | Done |
 | 136 | Continue a copy of a conversation in a new session | In progress |
-| 146 | Tell the other sessions when a note they hold changes | In progress |
-| 147 | Let agents in remote places send and answer messages | In progress |
+| 146 | Tell the other sessions when a note they hold changes | Done |
+| 147 | Let agents in remote places send and answer messages | Done |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
 | 149 | Let an agent drive the page of its session | In progress |
 | 162 | A Helpful assistant kind of agent as the worked example | Done |
@@ -108,8 +109,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 165 | Approve Copilot's folder-trust question on Start | Done |
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
-| 188 | Confirm a long pasted message in Copilot | In progress |
-| 190 | Keep a note change notice when the write lands as the agent finishes | In progress |
+| 188 | Confirm a long pasted message in Copilot | Done |
+| 190 | Keep a note change notice when the write lands as the agent finishes | Done |
 | 191 | Let an agent drive the page from a remote place | Selected |
 
 ## The page
@@ -214,7 +215,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 63 | Connect to remote places only when needed, and notice a stalled connection | Done |
 | 64 | Make cloud places only the machines Qoqpit created, never the kernel's own | Done |
 | 66 | Run the same worker for the local place as for SSH and the cloud | Done |
-| 150 | List the places and manage them from the page | In progress |
+| 150 | List the places and manage them from the page | Done |
 | 151 | Show a place's disk and memory, as a plugin | Done |
 | 152 | Keep a cloud machine awake while it is used | Selected |
 
