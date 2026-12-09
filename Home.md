@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 166 | Show an automatic compaction and background work that outlives the answer | In progress |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Done |
 | 119 | Complete commands and mention sessions in the message field | Done |
-| 120 | Attach files and images to a message and to the terminal | Selected |
+| 120 | Attach files and images to a message and to the terminal | In progress |
 | 121 | Choose the answer length for typed messages | Done |
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
@@ -154,11 +154,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 131 | Show a session's terminals as tabs | Done |
 | 132 | Open links and copy by dragging in the terminal | Done |
 | 133 | Browse and read a session's files in a panel | Done |
-| 134 | Make the terminal usable on a touch screen | Selected |
+| 134 | Make the terminal usable on a touch screen | In progress |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | In progress |
 | 138 | Voice conversation: speak progress while the agent works | Selected |
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
-| 140 | A figure for the voice conversation, and reading a note aloud | Selected |
+| 140 | A figure for the voice conversation, and reading a note aloud | In progress |
 | 141 | List all notes, with search and groups | Done |
 | 142 | Let the person edit and create notes | Done |
 | 143 | Show a note's earlier versions and restore one | Done |
