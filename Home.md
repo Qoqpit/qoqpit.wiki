@@ -226,8 +226,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 222 | Say a terminal is gone when it is ended twice | Done |
 | 223 | Find the test that leaves a subprocess running | In progress |
 | 224 | Make the third SSH lifetime test pass under load | In progress |
-| 225 | List a worker's terminals when its tmux has none | Selected |
-| 226 | Make the kept-message retry test wait for the message | Selected |
+| 225 | List a worker's terminals when its tmux has none | In progress |
+| 226 | Make the kept-message retry test wait for the message | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
 | 205 | Add a model source in a few clicks | In progress |
 
