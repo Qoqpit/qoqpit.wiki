@@ -180,6 +180,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 183 | Edit a text file in the files panel | Done |
 | 184 | Show one session alone on the full screen | Done |
 | 185 | Read a note aloud from its toolbar | Done |
+| 194 | Load plugin screens through the cloud gateway | Selected |
 
 ## The look
 
