@@ -108,6 +108,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
 | 188 | Confirm a long pasted message in Copilot | In progress |
+| 190 | Keep a note change notice when the write lands as the agent finishes | Selected |
 
 ## The page
 
@@ -135,7 +136,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
-| 116 | Show images in the chat | In progress |
+| 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | In progress |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Done |
@@ -145,7 +146,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
-| 125 | Choose the kind of agent and a first message in the New session form | In progress |
+| 125 | Choose the kind of agent and a first message in the New session form | Done |
 | 126 | Group and order sessions in the list, with a menu on each row | Done |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Done |
@@ -192,6 +193,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 177 | Give dialogs, menus and the toast the reference shape | Done |
 | 178 | Lay out Settings as the reference pages of cards | Done |
 | 179 | Replace the voice line with the reference floating orb | Done |
+| 189 | Keep a note's title readable on a phone | Selected |
 
 ## More places and harnesses
 
