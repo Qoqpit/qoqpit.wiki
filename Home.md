@@ -211,6 +211,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 201 | Default to very short answers and hide the length note | Selected |
 | 206 | Switch the session's view from one button with a menu | Selected |
 | 208 | Remove Open in a window from the Files panel | Selected |
+| 210 | Design a lighter session header | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
