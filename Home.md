@@ -236,7 +236,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 66 | Run the same worker for the local place as for SSH and the cloud | Done |
 | 150 | List the places and manage them from the page | Done |
 | 151 | Show a place's disk and memory, as a plugin | Done |
-| 152 | Keep a cloud machine awake while it is used | In progress |
+| 152 | Keep a cloud machine awake while it is used | Done |
 
 ## Closing the first version
 
