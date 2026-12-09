@@ -112,6 +112,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 188 | Confirm a long pasted message in Copilot | Done |
 | 190 | Keep a note change notice when the write lands as the agent finishes | Done |
 | 191 | Let an agent drive the page from a remote place | Selected |
+| 200 | Start every harness in its most permissive mode and confirm its prompts | Selected |
 
 ## The page
 
