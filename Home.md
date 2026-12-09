@@ -216,9 +216,10 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 212 | Open a session in the chat view | Selected |
 | 213 | Make the Copilot unconfirmed-model test pass every time | Selected |
 | 214 | Offer a local voice on the computer's own processor | Done |
-| 215 | Make the SSH liveness tests pass under load | Selected |
+| 215 | Make the SSH liveness tests pass under load | Done |
 | 216 | Make the activity line test pass under load | Selected |
 | 217 | Make the local terminal folder test pass under load | Selected |
+| 218 | Make the SSH test helper's port and the follow backoff test reliable | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
