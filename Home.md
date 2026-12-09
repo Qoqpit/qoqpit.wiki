@@ -96,7 +96,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 114 | Switch a session's agent during a conversation | In progress |
 | 127 | Put a session to sleep and wake it | Done |
 | 135 | Open a side chat beside a session | In progress |
-| 136 | Continue a copy of a conversation in a new session | In progress |
+| 136 | Continue a copy of a conversation in a new session | Selected |
 | 146 | Tell the other sessions when a note they hold changes | In progress |
 | 147 | Let agents in remote places send and answer messages | In progress |
 | 148 | Let a session wake itself at set minutes of the hour | Done |
@@ -107,6 +107,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 165 | Approve Copilot's folder-trust question on Start | Done |
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
+| 188 | Confirm a long pasted message in Copilot | Selected |
 
 ## The page
 
@@ -134,10 +135,9 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
 | 115 | Answer the agent's questions and permission requests from the chat | In progress |
-| 188 | Confirm a long pasted message in Copilot | In progress |
-| 116 | Show images in the chat | In progress |
+| 116 | Show images in the chat | Selected |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
-| 166 | Show an automatic compaction and background work that outlives the answer | In progress |
+| 166 | Show an automatic compaction and background work that outlives the answer | Selected |
 | 118 | Colour code, show dates and remember where the chat was scrolled | Done |
 | 119 | Complete commands and mention sessions in the message field | Done |
 | 120 | Attach files and images to a message and to the terminal | Selected |
@@ -145,7 +145,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 122 | Recall earlier messages with the arrow keys | Done |
 | 123 | Rename a session in the page and name it from its conversation | Done |
 | 124 | Resume an interrupted session from the page | Done |
-| 125 | Choose the kind of agent and a first message in the New session form | In progress |
+| 125 | Choose the kind of agent and a first message in the New session form | Selected |
 | 126 | Group and order sessions in the list, with a menu on each row | Done |
 | 128 | Mark the kind of agent and the harness in a session's row | Done |
 | 129 | Resize and collapse the sidebar, and show its indicators and warnings | Done |
@@ -172,7 +172,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 159 | Read a selected passage aloud | Done |
 | 160 | Talk about a selected passage by voice | In progress |
 | 161 | The same selection actions in a note | Done |
-| 182 | Keep the chat at its end when content grows after the page scrolled | In progress |
+| 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
 | 183 | Edit a text file in the files panel | Done |
 | 184 | Show one session alone on the full screen | Done |
 | 185 | Read a note aloud from its toolbar | Done |
