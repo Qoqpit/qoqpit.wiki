@@ -218,6 +218,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 214 | Offer a local voice on the computer's own processor | Done |
 | 215 | Make the SSH liveness tests pass under load | Selected |
 | 216 | Make the activity line test pass under load | Selected |
+| 217 | Make the local terminal folder test pass under load | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Selected |
 | 205 | Add a model source in a few clicks | Selected |
 
