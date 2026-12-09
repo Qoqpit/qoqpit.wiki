@@ -172,7 +172,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 182 | Keep the chat at its end when content grows after the page scrolled | Selected |
 | 183 | Edit a text file in the files panel | In progress |
 | 184 | Show one session alone on the full screen | Done |
-| 185 | Read a note aloud from its toolbar | In progress |
+| 185 | Read a note aloud from its toolbar | Selected |
 
 ## The look
 
