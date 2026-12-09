@@ -108,7 +108,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 167 | A Copilot session in a plain folder still stops at the folder-trust question | Done |
 | 181 | Do not show a session waiting for a question while Qoqpit changes its model | Done |
 | 188 | Confirm a long pasted message in Copilot | In progress |
-| 190 | Keep a note change notice when the write lands as the agent finishes | Selected |
+| 190 | Keep a note change notice when the write lands as the agent finishes | In progress |
 
 ## The page
 
