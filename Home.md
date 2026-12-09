@@ -198,6 +198,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 178 | Lay out Settings as the reference pages of cards | Done |
 | 179 | Replace the voice line with the reference floating orb | Done |
 | 189 | Keep a note's title readable on a phone | Done |
+| 195 | Mark sessions with their harness logos | Selected |
 
 ## More places and harnesses
 
