@@ -223,7 +223,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 219 | Say when an agent is not signed in | Done |
 | 220 | Make the prepared cloud check test reliable | Done |
 | 221 | Make the status line compaction test reliable | Done |
-| 222 | Say a terminal is gone when it is ended twice | In progress |
+| 222 | Say a terminal is gone when it is ended twice | Done |
 | 223 | Find the test that leaves a subprocess running | In progress |
 | 224 | Make the third SSH lifetime test pass under load | In progress |
 | 225 | List a worker's terminals when its tmux has none | Selected |
