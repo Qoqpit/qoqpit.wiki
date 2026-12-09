@@ -220,10 +220,12 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 216 | Make the activity line test pass under load | Done |
 | 217 | Make the local terminal folder test pass under load | Done |
 | 218 | Make the SSH test helper's port and the follow backoff test reliable | Done |
-| 219 | Say when an agent is not signed in | Selected |
-| 220 | Make the prepared cloud check test reliable | Selected |
+| 219 | Say when an agent is not signed in | In progress |
+| 220 | Make the prepared cloud check test reliable | Done |
 | 221 | Make the status line compaction test reliable | Selected |
 | 222 | Say a terminal is gone when it is ended twice | Selected |
+| 223 | Find the test that leaves a subprocess running | Selected |
+| 224 | Make the third SSH lifetime test pass under load | Selected |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
 | 205 | Add a model source in a few clicks | In progress |
 
