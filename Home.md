@@ -229,7 +229,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 225 | List a worker's terminals when its tmux has none | Done |
 | 226 | Make the kept-message retry test wait for the message | Done |
 | 227 | Bring the full check back to green | In progress |
-| 228 | Run a second full check separately | In progress |
+| 228 | Run a second full check separately | Done |
 | 229 | Start a full check fast quickly | In progress |
 | 230 | Update the live instance with one command that verifies itself | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
