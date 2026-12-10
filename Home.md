@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 110 | Change the model, effort and auto-compact of a running session | Done |
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
-| 115 | Answer the agent's questions and permission requests from the chat | Withdrawn |
+| 115 | Answer the agent's questions and permission requests from the chat | Done |
 | 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | Done |
@@ -162,7 +162,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 133 | Browse and read a session's files in a panel | Done |
 | 134 | Make the terminal usable on a touch screen | Done |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Done |
-| 138 | Voice conversation: speak progress while the agent works | Withdrawn |
+| 138 | Voice conversation: speak progress while the agent works | In progress |
 | 139 | Voices and speech recognition from cloud services, as plugins | Withdrawn |
 | 140 | A figure for the voice conversation, and reading a note aloud | Done |
 | 141 | List all notes, with search and groups | Done |
@@ -228,10 +228,21 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 224 | Make the third SSH lifetime test pass under load | Done |
 | 225 | List a worker's terminals when its tmux has none | Done |
 | 226 | Make the kept-message retry test wait for the message | Done |
-| 227 | Bring the full check back to green | In progress |
+| 227 | Bring the full check back to green | Done |
 | 228 | Run a second full check separately | Done |
-| 229 | Start a full check fast quickly | In progress |
+| 229 | Start a full check fast quickly | Done |
 | 230 | Update the live instance with one command that verifies itself | Done |
+| 231 | Show the agent's steps as one line with the latest call | In progress |
+| 232 | Show where a session works only in Files | In progress |
+| 233 | Show an unfinished model source without an error | In progress |
+| 234 | Size the sidebar tabs to their words | In progress |
+| 235 | Drop the first message from the New session form | In progress |
+| 236 | Put the Qoqpit logo before New session | In progress |
+| 237 | Start Codex with Full Access by default | In progress |
+| 238 | Set voice with two engines and a woman's and a man's voice | Planned |
+| 239 | Say why containers cannot run here, once and plainly | Planned |
+| 240 | Drop the Enabled label beside a plugin's switch | In progress |
+| 241 | Peek at a session from its row | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
