@@ -41,7 +41,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 73 | Load a plugin folder as a Python package | Done |
 | 81 | Account for unreadable subprocess coverage in the full check | Done |
 | 83 | Enforce the existing coverage floor before rounding | Done |
-| 100 | Explain full-check coverage variation and give the existing floor headroom | Paused |
+| 100 | Explain full-check coverage variation and give the existing floor headroom | Dropped |
 | 104 | Work fast with deterministic tests only | Done |
 | 168 | Generate the API schema without starting agent programs | Done |
 | 180 | Make the Claude Code changes test wait for the idle prompt reliably | Done |
