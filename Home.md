@@ -162,7 +162,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 133 | Browse and read a session's files in a panel | Done |
 | 134 | Make the terminal usable on a touch screen | Done |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Done |
-| 138 | Voice conversation: speak progress while the agent works | In progress |
+| 138 | Voice conversation: speak progress while the agent works | Done |
 | 139 | Voices and speech recognition from cloud services, as plugins | Withdrawn |
 | 140 | A figure for the voice conversation, and reading a note aloud | Done |
 | 141 | List all notes, with search and groups | Done |
@@ -232,16 +232,16 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 228 | Run a second full check separately | Done |
 | 229 | Start a full check fast quickly | Done |
 | 230 | Update the live instance with one command that verifies itself | Done |
-| 231 | Show the agent's steps as one line with the latest call | In progress |
-| 232 | Show where a session works only in Files | In progress |
-| 233 | Show an unfinished model source without an error | In progress |
-| 234 | Size the sidebar tabs to their words | In progress |
-| 235 | Drop the first message from the New session form | In progress |
-| 236 | Put the Qoqpit logo before New session | In progress |
-| 237 | Start Codex with Full Access by default | In progress |
+| 231 | Show the agent's steps as one line with the latest call | Done |
+| 232 | Show where a session works only in Files | Done |
+| 233 | Show an unfinished model source without an error | Done |
+| 234 | Size the sidebar tabs to their words | Done |
+| 235 | Drop the first message from the New session form | Done |
+| 236 | Put the Qoqpit logo before New session | Done |
+| 237 | Start Codex with Full Access by default | Done |
 | 238 | Set voice with two engines and a woman's and a man's voice | Planned |
 | 239 | Say why containers cannot run here, once and plainly | Planned |
-| 240 | Drop the Enabled label beside a plugin's switch | In progress |
+| 240 | Drop the Enabled label beside a plugin's switch | Done |
 | 241 | Peek at a session from its row | Done |
 | 242 | Let Codex and Copilot answer a one-shot question | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
