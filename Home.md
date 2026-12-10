@@ -204,7 +204,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 179 | Replace the voice line with the reference floating orb | Done |
 | 189 | Keep a note's title readable on a phone | Done |
 | 195 | Mark sessions with their harness logos | Done |
-| 196 | Start a session with few choices and defaults from Settings | In progress |
+| 196 | Start a session with few choices and defaults from Settings | Done |
 | 197 | Give attaching a note a note icon, not a paperclip | Done |
 | 198 | Give the message box's plus the reference choices and order | Done |
 | 199 | Show models by name alone in the model menu | Done |
@@ -228,8 +228,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 224 | Make the third SSH lifetime test pass under load | Done |
 | 225 | List a worker's terminals when its tmux has none | Done |
 | 226 | Make the kept-message retry test wait for the message | Done |
-| 202 | Keep built-in instructions out of Settings and leave no empty field | In progress |
-| 205 | Add a model source in a few clicks | In progress |
+| 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
+| 205 | Add a model source in a few clicks | Done |
 
 ## More places and harnesses
 
