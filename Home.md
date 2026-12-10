@@ -231,7 +231,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 227 | Bring the full check back to green | In progress |
 | 228 | Run a second full check separately | Done |
 | 229 | Start a full check fast quickly | In progress |
-| 230 | Update the live instance with one command that verifies itself | In progress |
+| 230 | Update the live instance with one command that verifies itself | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
