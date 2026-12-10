@@ -162,7 +162,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 133 | Browse and read a session's files in a panel | Done |
 | 134 | Make the terminal usable on a touch screen | Done |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Done |
-| 138 | Voice conversation: speak progress while the agent works | Selected |
+| 138 | Voice conversation: speak progress while the agent works | Done |
 | 139 | Voices and speech recognition from cloud services, as plugins | Selected |
 | 140 | A figure for the voice conversation, and reading a note aloud | Done |
 | 141 | List all notes, with search and groups | Done |
