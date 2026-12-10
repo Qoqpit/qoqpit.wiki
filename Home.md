@@ -228,6 +228,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 224 | Make the third SSH lifetime test pass under load | Done |
 | 225 | List a worker's terminals when its tmux has none | Done |
 | 226 | Make the kept-message retry test wait for the message | Done |
+| 227 | Bring the full check back to green | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
