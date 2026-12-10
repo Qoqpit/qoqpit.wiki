@@ -242,7 +242,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 238 | Set voice with two engines and a woman's and a man's voice | Planned |
 | 239 | Say why containers cannot run here, once and plainly | Planned |
 | 240 | Drop the Enabled label beside a plugin's switch | In progress |
-| 241 | Peek at a session from its row | In progress |
+| 241 | Peek at a session from its row | Done |
+| 242 | Let Codex and Copilot answer a one-shot question | In progress |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
