@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 110 | Change the model, effort and auto-compact of a running session | Done |
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
-| 115 | Answer the agent's questions and permission requests from the chat | Paused |
+| 115 | Answer the agent's questions and permission requests from the chat | Done |
 | 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | Done |
