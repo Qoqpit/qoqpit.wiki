@@ -75,7 +75,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 74 | Keep an open terminal view working when its session is resumed | Done |
 | 75 | Offer an agent's message again when its recipient is resumed | Done |
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
-| 78 | Show a Codex session as idle after the person stops its turn | Done |
+| 78 | Show a Codex session as idle after the person stops its turn | Withdrawn |
 | 69 | Type messages through one shared step for all three harnesses | Done |
 | 79 | Leave a Codex draft for manual submission when another terminal input edits it | Done |
 | 80 | Diagnose why the first chat message can stay queued in an idle Codex session | Done |
@@ -141,7 +141,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 110 | Change the model, effort and auto-compact of a running session | Done |
 | 111 | Show how full a session's context is and compact it from the page | Done |
 | 112 | Choose effort and permission mode at start, and set them as defaults for each agent | Done |
-| 115 | Answer the agent's questions and permission requests from the chat | Done |
+| 115 | Answer the agent's questions and permission requests from the chat | Withdrawn |
 | 116 | Show images in the chat | Done |
 | 117 | Show how long the agent has been working and what it is doing now | Done |
 | 166 | Show an automatic compaction and background work that outlives the answer | Done |
@@ -162,8 +162,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 133 | Browse and read a session's files in a panel | Done |
 | 134 | Make the terminal usable on a touch screen | Done |
 | 137 | Voice conversation: manual listening, a pause the person sets, and spoken commands | Done |
-| 138 | Voice conversation: speak progress while the agent works | Done |
-| 139 | Voices and speech recognition from cloud services, as plugins | Done |
+| 138 | Voice conversation: speak progress while the agent works | Withdrawn |
+| 139 | Voices and speech recognition from cloud services, as plugins | Withdrawn |
 | 140 | A figure for the voice conversation, and reading a note aloud | Done |
 | 141 | List all notes, with search and groups | Done |
 | 142 | Let the person edit and create notes | Done |
