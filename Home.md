@@ -240,7 +240,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 236 | Put the Qoqpit logo before New session | Done |
 | 237 | Start Codex with Full Access by default | Done |
 | 238 | Set voice with two engines and a woman's and a man's voice | In progress |
-| 239 | Say why containers cannot run here, once and plainly | In progress |
+| 239 | Say why containers cannot run here, once and plainly | Done |
 | 240 | Drop the Enabled label beside a plugin's switch | Done |
 | 241 | Peek at a session from its row | Done |
 | 242 | Let Codex and Copilot answer a one-shot question | Done |
