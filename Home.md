@@ -245,7 +245,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 241 | Peek at a session from its row | Done |
 | 242 | Let Codex and Copilot answer a one-shot question | Done |
 | 243 | Show no steps in the chat, only the latest call under Working | Done |
-| 244 | Add the Qoqpit engineer kind of agent | In progress |
+| 244 | Add the Qoqpit engineer kind of agent | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
