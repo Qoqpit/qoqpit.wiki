@@ -75,7 +75,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 74 | Keep an open terminal view working when its session is resumed | Done |
 | 75 | Offer an agent's message again when its recipient is resumed | Done |
 | 76 | Send a long message to Copilot in a narrow terminal | Done |
-| 78 | Show a Codex session as idle after the person stops its turn | Paused |
+| 78 | Show a Codex session as idle after the person stops its turn | Done |
 | 69 | Type messages through one shared step for all three harnesses | Done |
 | 79 | Leave a Codex draft for manual submission when another terminal input edits it | Done |
 | 80 | Diagnose why the first chat message can stay queued in an idle Codex session | Done |
