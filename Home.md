@@ -280,6 +280,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 276 | Add optional skills, Task register and Mockups, turned on or off in Settings | Done |
 | 277 | Fold another session's message in the chat, opened on request | Done |
 | 278 | Show only the words of another session's message in the chat | Done |
+| 279 | Attach terminals one at a time, so tmux does not crash and take every agent with it | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
