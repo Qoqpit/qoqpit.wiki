@@ -256,6 +256,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 252 | Settle an uncertain message once the agent takes a later turn | Done |
 | 253 | Draw the kernel's notices as quiet lines, like how long a turn took | Done |
 | 254 | Let an unused session, and one waiting on an uncertain command, fall asleep | Done |
+| 255 | Stand a group's sessions in from its head, under its folder | Done |
+| 256 | Tell of a sleeping session before recovery reaches it | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
