@@ -254,6 +254,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 250 | Show how long a turn took as a quiet line with a check, without hairlines | Done |
 | 251 | Take a picture and a long paste in Claude Code's box for the message, and drop the length tag | Done |
 | 252 | Settle an uncertain message once the agent takes a later turn | Done |
+| 253 | Draw the kernel's notices as quiet lines, like how long a turn took | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
