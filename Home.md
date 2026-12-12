@@ -273,6 +273,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 269 | Show the dictation modes as three icons with tooltips | Done |
 | 270 | Remove the Auto way of listening from the voice conversation | Done |
 | 271 | End a compaction Claude Code made ahead once its summary is made | Done |
+| 272 | Show the chosen dictation mode in the microphone's corner | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
