@@ -252,6 +252,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 248 | Run container sessions on macOS through podman machine | Done |
 | 249 | Show the processor in the sidebar, with a setting to hide it | Done |
 | 250 | Show how long a turn took as a quiet line with a check, without hairlines | Done |
+| 251 | Take a picture and a long paste in Claude Code's box for the message, and drop the length tag | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
