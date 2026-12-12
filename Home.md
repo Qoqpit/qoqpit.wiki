@@ -258,6 +258,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 254 | Let an unused session, and one waiting on an uncertain command, fall asleep | Done |
 | 255 | Stand a group's sessions in from its head, under its folder | Done |
 | 256 | Tell of a sleeping session before recovery reaches it | Done |
+| 257 | Know a question in bold as answered in the chat | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
