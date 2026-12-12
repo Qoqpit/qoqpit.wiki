@@ -278,6 +278,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 274 | Start the voice conversation at once and choose the figure's place in its menu | Done |
 | 275 | Show no compaction under way while Claude Code makes it in the background | Done |
 | 276 | Add optional skills, Task register and Mockups, turned on or off in Settings | Done |
+| 277 | Fold another session's message in the chat, opened on request | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
