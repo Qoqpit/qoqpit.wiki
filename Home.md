@@ -267,6 +267,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 263 | Remove the General kind of agent | Done |
 | 264 | Run the local voice on an Intel Mac and write down a dictation once it is stopped | Done |
 | 265 | Name a session's model with its version before its first reply | Done |
+| 266 | Say when a dictation heard nothing | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
