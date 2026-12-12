@@ -251,6 +251,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 247 | Draw the chat in the order of time, with every word of the agent and the steps folded between them | Done |
 | 248 | Run container sessions on macOS through podman machine | Done |
 | 249 | Show the processor in the sidebar, with a setting to hide it | Done |
+| 250 | Show how long a turn took as a quiet line with a check, without hairlines | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
