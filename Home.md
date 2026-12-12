@@ -260,6 +260,11 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 256 | Tell of a sleeping session before recovery reaches it | Done |
 | 257 | Know a question in bold as answered in the chat | Done |
 | 258 | Add the Analyst kind of agent | Done |
+| 259 | Offer a Restart button when the code has changed | Done |
+| 260 | Give the Analyst a brain icon and let it open the conversation | Done |
+| 261 | Send a short answer-length tag, explained once | Done |
+| 262 | Name a session in the New session window, after its kind | Done |
+| 263 | Remove the General kind of agent | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
