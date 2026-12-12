@@ -259,6 +259,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 255 | Stand a group's sessions in from its head, under its folder | Done |
 | 256 | Tell of a sleeping session before recovery reaches it | Done |
 | 257 | Know a question in bold as answered in the chat | Done |
+| 258 | Add the Analyst kind of agent | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
