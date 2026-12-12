@@ -249,6 +249,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 245 | Take Claude Code's hint in an empty input box for no draft | Done |
 | 246 | Type again a message Claude Code lost when it began a new conversation | Done |
 | 247 | Draw the chat in the order of time, with every word of the agent and the steps folded between them | Done |
+| 248 | Run container sessions on macOS through podman machine | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
