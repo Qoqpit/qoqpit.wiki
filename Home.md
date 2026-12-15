@@ -283,6 +283,8 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 279 | Attach terminals one at a time, so tmux does not crash and take every agent with it | Done |
 | 280 | Submit a long Claude Code message the input box shows only in part, so it does not hold later ones | Done |
 | 281 | Make a model change after a turn that ended in a question, so messages do not wait for it | Done |
+| 282 | Read Claude Code's input box when its top border has a title after the hidden-rows count | Done |
+| 283 | Keep the sidebar tabs their full height when the session list is long | Done |
 | 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
