@@ -288,7 +288,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 284 | Read an empty Claude Code input box whose cursor is followed by colour codes | Done |
 | 285 | Deliver a message from another agent to an idle Claude Code through a channel, whatever its input box holds | Done |
 | 286 | Give the Claude Code channel to a session signed in by a token or key, as in a container | Done |
-| 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
+| 287 | Give an idle Codex a message from another agent through an app server of its own, as Claude Code gets its channel | Done || 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
 | 205 | Add a model source in a few clicks | Done |
 
 ## More places and harnesses
