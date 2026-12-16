@@ -289,7 +289,7 @@ Statuses: Planned, Selected, In progress, In review, Done.
 | 285 | Deliver a message from another agent to an idle Claude Code through a channel, whatever its input box holds | Done |
 | 286 | Give the Claude Code channel to a session signed in by a token or key, as in a container | Done |
 | 287 | Give an idle Codex a message from another agent through an app server of its own, as Claude Code gets its channel | Done || 202 | Keep built-in instructions out of Settings and leave no empty field | Done |
-| 205 | Add a model source in a few clicks | Done |
+| 288 | Look again every minute for the agents of sessions whose place was out of reach at start, as a stopped Podman machine | Done || 205 | Add a model source in a few clicks | Done |
 
 ## More places and harnesses
 
